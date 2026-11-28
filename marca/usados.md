@@ -16,6 +16,7 @@
 | 2026-11-28 | corte-014 | alanzoka | 2942407120@15406 | A VENDA DA LUCIA DEU MUITO ERRADO NO GTA 6 |
 | 2026-11-28 | corte-015 | alanzoka | 220667357 | O ALANZOKA PERDEU A CALMA NESSA LUTA |
 | 2026-11-28 | corte-016 | bistecone | 409600665 | A VOADORA DO BISTECONE NA VILA DE ARTISTAS |
+| 2026-11-28 | corte-017 | snopey | 49998182 | A MINA FLUTUANDO NA RUA / INJOGÁVEL, NÃO JOGO MAIS |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -82,3 +83,9 @@
 | 3085955436 | facada | nudez do GTA VI |
 | 1756861924 | snopey | loja de biquíni do GTA VI |
 | 2934852559@25459 | snopey | nudez do GTA VI (live) |
+| 1671336372 | alanzoka | cena sexual/nudez (bronzeador) do GTA VI |
+| 3743004212 | snopey | nudez (chuveiro) do GTA VI |
+| 2814827566 | snopey | nudez do GTA VI |
+| 4083858420 | snopey | just chatting, publi/xingamentos |
+| 3407108354 | snopey | cena sugestiva, sem pico |
+| 3292006364 | snopey | sem pico forte, legenda queimada (reserva) |
