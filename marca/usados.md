@@ -22,6 +22,7 @@
 | 2026-11-29 | corte-020 | paulinholoko | 1207310026 | O PAULINHO ACELEROU O HELI E NÃO PAROU DE RIR |
 | 2026-11-29 | corte-021 | bistecone | 4110311125 | PASSARAM A PERNA NO BISTECONE NO GTA 6 |
 | 2026-11-29 | corte-022 | alanzoka | 2938467977@26432 | ERA SÓ UM POUSO NO PÂNTANO DO GTA 6 |
+| 2026-11-29 | corte-023 | coringa (kick) | clip_01M85DYBHW43T7TJBY378402K0 | O CORINGA PERDEU NA SINUCA DO GTA 6 |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -116,3 +117,9 @@
 | 2944308877@2421 | paulinholoko | watch party, sem jogo |
 | 2938467977@24946 | alanzoka | gameplay calma, sem pico |
 | 2938467977@28545 | alanzoka | gameplay calma, sem pico |
+| clip_01M835SA69EW8CAC2QX584RYYJ | coringa (kick) | sem pico claro, fuga noturna escura, 180 s |
+| clip_01M85EYFZCP1A9B2WE6T7V0ZXA | coringa (kick) | assalto calmo, sem pico |
+| clip_01M84VBQBP3PWE0GKDCPZHWEDS | coringa (kick) | carro voador sem reação forte (reserva) |
+| 2933611066@37348 | snopey | festa com biquínis (cena sugestiva) do GTA VI |
+| 2933611066@2061 | snopey | drogas na cena e legenda queimada |
+| 2933611066@14892 | snopey | clube de strip do GTA VI |
