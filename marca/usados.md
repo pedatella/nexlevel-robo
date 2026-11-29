@@ -18,6 +18,7 @@
 | 2026-11-28 | corte-016 | bistecone | 409600665 | A VOADORA DO BISTECONE NA VILA DE ARTISTAS |
 | 2026-11-28 | corte-017 | snopey | 49998182 | A MINA FLUTUANDO NA RUA / INJOGÁVEL, NÃO JOGO MAIS |
 | 2026-11-29 | corte-018 | alanzoka | 2940381916@14489 | O ALANZOKA ENTROU NA BRIGA DA PONTE |
+| 2026-11-29 | corte-019 | alanzoka | 3774075013 | ELE NÃO ERA NASCIDO QUANDO JOGUEI SLENDER |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
