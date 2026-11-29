@@ -17,6 +17,7 @@
 | 2026-11-28 | corte-015 | alanzoka | 220667357 | O ALANZOKA PERDEU A CALMA NESSA LUTA |
 | 2026-11-28 | corte-016 | bistecone | 409600665 | A VOADORA DO BISTECONE NA VILA DE ARTISTAS |
 | 2026-11-28 | corte-017 | snopey | 49998182 | A MINA FLUTUANDO NA RUA / INJOGÁVEL, NÃO JOGO MAIS |
+| 2026-11-29 | corte-018 | alanzoka | 2940381916@14489 | O ALANZOKA ENTROU NA BRIGA DA PONTE |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -89,3 +90,7 @@
 | 4083858420 | snopey | just chatting, publi/xingamentos |
 | 3407108354 | snopey | cena sugestiva, sem pico |
 | 3292006364 | snopey | sem pico forte, legenda queimada (reserva) |
+| 2927116113@5422 | bistecone | fala sexual, sem pico |
+| 2927116113@6426 | bistecone | gameplay calma, sem pico |
+| 1447431881 | paulinholoko | gameplay calmo, sem pico |
+| 3844901488 | paulinholoko | legenda queimada, sem pico |
