@@ -21,6 +21,7 @@
 | 2026-11-29 | corte-019 | alanzoka | 3774075013 | ELE NÃO ERA NASCIDO QUANDO JOGUEI SLENDER |
 | 2026-11-29 | corte-020 | paulinholoko | 1207310026 | O PAULINHO ACELEROU O HELI E NÃO PAROU DE RIR |
 | 2026-11-29 | corte-021 | bistecone | 4110311125 | PASSARAM A PERNA NO BISTECONE NO GTA 6 |
+| 2026-11-29 | corte-022 | alanzoka | 2938467977@26432 | ERA SÓ UM POUSO NO PÂNTANO DO GTA 6 |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -110,3 +111,8 @@
 | 912489901 | bistecone | violência contra NPC em banheiro, sem pico |
 | clip_01M836ST2X5VXRCHJTZ7JHEPN6 | coringa (kick) | cena sugestiva (jacuzzi) do GTA VI |
 | clip_01M83212TBR4TS4V2MEZ9Z74YQ | coringa (kick) | nudez/cena sexual do GTA VI |
+| 1609200930 | alanzoka | só 18 s, sem pico claro (reserva) |
+| 2944308877@5388 | paulinholoko | tela NO SIGNAL |
+| 2944308877@2421 | paulinholoko | watch party, sem jogo |
+| 2938467977@24946 | alanzoka | gameplay calma, sem pico |
+| 2938467977@28545 | alanzoka | gameplay calma, sem pico |
