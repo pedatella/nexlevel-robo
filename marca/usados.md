@@ -20,6 +20,7 @@
 | 2026-11-29 | corte-018 | alanzoka | 2940381916@14489 | O ALANZOKA ENTROU NA BRIGA DA PONTE |
 | 2026-11-29 | corte-019 | alanzoka | 3774075013 | ELE NÃO ERA NASCIDO QUANDO JOGUEI SLENDER |
 | 2026-11-29 | corte-020 | paulinholoko | 1207310026 | O PAULINHO ACELEROU O HELI E NÃO PAROU DE RIR |
+| 2026-11-29 | corte-021 | bistecone | 4110311125 | PASSARAM A PERNA NO BISTECONE NO GTA 6 |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -105,3 +106,7 @@
 | 1535075070 | paulinholoko | sem pico claro, conversa |
 | clip_01M83910CAT9950NPKSRJ4MW66 | coringa (kick) | helicóptero calmo, sem pico |
 | clip_01M8FE93B532W22BYK1NVM7K2S | coringa (kick) | casamento, sem jogo |
+| 501586845 | bistecone | luta escura, sem pico claro (reserva) |
+| 912489901 | bistecone | violência contra NPC em banheiro, sem pico |
+| clip_01M836ST2X5VXRCHJTZ7JHEPN6 | coringa (kick) | cena sugestiva (jacuzzi) do GTA VI |
+| clip_01M83212TBR4TS4V2MEZ9Z74YQ | coringa (kick) | nudez/cena sexual do GTA VI |
