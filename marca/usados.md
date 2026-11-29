@@ -23,6 +23,7 @@
 | 2026-11-29 | corte-021 | bistecone | 4110311125 | PASSARAM A PERNA NO BISTECONE NO GTA 6 |
 | 2026-11-29 | corte-022 | alanzoka | 2938467977@26432 | ERA SÓ UM POUSO NO PÂNTANO DO GTA 6 |
 | 2026-11-29 | corte-023 | coringa (kick) | clip_01M85DYBHW43T7TJBY378402K0 | O CORINGA PERDEU NA SINUCA DO GTA 6 |
+| 2026-11-29 | corte-024 | paulinholoko | 1601088035 | O PAULINHO PASSOU VERGONHA NA PISTA |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -123,3 +124,9 @@
 | 2933611066@37348 | snopey | festa com biquínis (cena sugestiva) do GTA VI |
 | 2933611066@2061 | snopey | drogas na cena e legenda queimada |
 | 2933611066@14892 | snopey | clube de strip do GTA VI |
+| 2706557299 | snopey | já descartado (sangue); repetido na busca |
+| 1590163213 | paulinholoko | RP de polícia, sem pico forte |
+| 2068146283 | alanzoka | watch party Fallout, sem jogo |
+| 2936272189@7858 | alanzoka | direção calma à noite, sem pico |
+| 2936272189@3156 | alanzoka | cutscene sugestiva do GTA VI, sem pico |
+| 2936272189@15038 | alanzoka | direção calma, sem pico claro |
