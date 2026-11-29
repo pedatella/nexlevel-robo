@@ -19,6 +19,7 @@
 | 2026-11-28 | corte-017 | snopey | 49998182 | A MINA FLUTUANDO NA RUA / INJOGÁVEL, NÃO JOGO MAIS |
 | 2026-11-29 | corte-018 | alanzoka | 2940381916@14489 | O ALANZOKA ENTROU NA BRIGA DA PONTE |
 | 2026-11-29 | corte-019 | alanzoka | 3774075013 | ELE NÃO ERA NASCIDO QUANDO JOGUEI SLENDER |
+| 2026-11-29 | corte-020 | paulinholoko | 1207310026 | O PAULINHO ACELEROU O HELI E NÃO PAROU DE RIR |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -95,3 +96,12 @@
 | 2927116113@6426 | bistecone | gameplay calma, sem pico |
 | 1447431881 | paulinholoko | gameplay calmo, sem pico |
 | 3844901488 | paulinholoko | legenda queimada, sem pico |
+| 96566195 | bistecone | cena sugestiva (biquíni) do GTA VI |
+| 3207199881 | snopey | sem jogo (react), sem pico |
+| 2253224789 | snopey | sem jogo, só chat |
+| 3122877194 | paulinholoko | direção calma, sem pico |
+| 639776473 | paulinholoko | gameplay calmo, sem pico |
+| 4193147145 | paulinholoko | sem pico claro |
+| 1535075070 | paulinholoko | sem pico claro, conversa |
+| clip_01M83910CAT9950NPKSRJ4MW66 | coringa (kick) | helicóptero calmo, sem pico |
+| clip_01M8FE93B532W22BYK1NVM7K2S | coringa (kick) | casamento, sem jogo |
