@@ -26,6 +26,7 @@
 | 2026-11-29 | corte-024 | paulinholoko | 1601088035 | O PAULINHO PASSOU VERGONHA NA PISTA |
 | 2026-11-30 | corte-025 | alanzoka | 1752171377 | O CHAPÉU DEU LUFA-LUFA E O ALAN SURTOU |
 | 2026-11-30 | corte-026 | paulinholoko | 1748721933 | O CARRO DO PAULINHO VOOU NO MORRO DO GTA |
+| 2026-11-30 | corte-027 | snopey | 2932796422@4623 | ELE EMPINOU A MOTO E O GTA 6 COBROU CARO |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
