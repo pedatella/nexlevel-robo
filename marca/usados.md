@@ -27,6 +27,7 @@
 | 2026-11-30 | corte-025 | alanzoka | 1752171377 | O CHAPÉU DEU LUFA-LUFA E O ALAN SURTOU |
 | 2026-11-30 | corte-026 | paulinholoko | 1748721933 | O CARRO DO PAULINHO VOOU NO MORRO DO GTA |
 | 2026-11-30 | corte-027 | snopey | 2932796422@4623 | ELE EMPINOU A MOTO E O GTA 6 COBROU CARO |
+| 2026-11-30 | corte-028 | alanzoka | 1550173618 | ALAN TENTA DESARMAR A BOMBA E SE PERDE NO FIO |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -155,3 +156,6 @@
 | 1885883277 | paulinholoko | tela de carregamento, sem pico |
 | 3656081664 | paulinholoko | slots/cassino |
 | 938585498 | alanzoka | Zomboid, sem pico forte (reserva) |
+| 4262615885 | paulinholoko | stealth calmo, sem pico (reserva) |
+| 3431860154 | snopey | cena sexual (set de filmagem) do GTA VI |
+| 933309165 | facada | conversa/tela de desktop, sem jogo |
