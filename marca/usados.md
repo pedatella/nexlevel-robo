@@ -28,6 +28,7 @@
 | 2026-11-30 | corte-026 | paulinholoko | 1748721933 | O CARRO DO PAULINHO VOOU NO MORRO DO GTA |
 | 2026-11-30 | corte-027 | snopey | 2932796422@4623 | ELE EMPINOU A MOTO E O GTA 6 COBROU CARO |
 | 2026-11-30 | corte-028 | alanzoka | 1550173618 | ALAN TENTA DESARMAR A BOMBA E SE PERDE NO FIO |
+| 2026-11-30 | corte-029 | coringa (kick) | clip_01M89D9D6HSP9BSSN5H7AMS01P | O CORINGA MATOU A LÚCIA NA CORRIDA DO GTA 6 |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -159,3 +160,10 @@
 | 4262615885 | paulinholoko | stealth calmo, sem pico (reserva) |
 | 3431860154 | snopey | cena sexual (set de filmagem) do GTA VI |
 | 933309165 | facada | conversa/tela de desktop, sem jogo |
+| 2960961861 | paulinholoko | legenda queimada, calmo, sem pico |
+| 1943311124 | paulinholoko | conversa, sem jogo |
+| clip_01M8FT4JME2H97T5EN0MMZWD6J | coringa (kick) | IRL casamento, sem jogo |
+| clip_01M88F3942S0SNT2EZ4QJAY1MC | coringa (kick) | just chatting |
+| clip_01M87Y2YV6NYRP7EVS2VCD8HC8 | coringa (kick) | sem jogo |
+| clip_01M8BVRZZ65JYKWYQ4Q35TRBZE | coringa (kick) | IRL paintball, xingamento ofensivo |
+| clip_01M830GDHDB4QMAN1QHEDHZGRN | coringa (kick) | paraquedas calmo, sem pico |
