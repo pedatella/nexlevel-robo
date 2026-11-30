@@ -25,6 +25,7 @@
 | 2026-11-29 | corte-023 | coringa (kick) | clip_01M85DYBHW43T7TJBY378402K0 | O CORINGA PERDEU NA SINUCA DO GTA 6 |
 | 2026-11-29 | corte-024 | paulinholoko | 1601088035 | O PAULINHO PASSOU VERGONHA NA PISTA |
 | 2026-11-30 | corte-025 | alanzoka | 1752171377 | O CHAPÉU DEU LUFA-LUFA E O ALAN SURTOU |
+| 2026-11-30 | corte-026 | paulinholoko | 1748721933 | O CARRO DO PAULINHO VOOU NO MORRO DO GTA |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -145,3 +146,11 @@
 | 3237906888 | piuzinho | conversa, sem jogo |
 | 3452495751 | piuzinho | conversa, sem jogo |
 | 3819836272 | piuzinho | conversa, sem jogo |
+| 1243556384 | alanzoka | clube de strip do GTA VI |
+| 4059747269 | alanzoka | celular com imagens sugestivas |
+| 3084535302 | alanzoka | nudez (chuveiro) do GTA VI |
+| 2575724738 | alanzoka | cena calma de prisão, legenda queimada |
+| 2342744512 | alanzoka | just chatting, sem jogo |
+| 1885883277 | paulinholoko | tela de carregamento, sem pico |
+| 3656081664 | paulinholoko | slots/cassino |
+| 938585498 | alanzoka | Zomboid, sem pico forte (reserva) |
