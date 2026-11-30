@@ -24,6 +24,7 @@
 | 2026-11-29 | corte-022 | alanzoka | 2938467977@26432 | ERA SÓ UM POUSO NO PÂNTANO DO GTA 6 |
 | 2026-11-29 | corte-023 | coringa (kick) | clip_01M85DYBHW43T7TJBY378402K0 | O CORINGA PERDEU NA SINUCA DO GTA 6 |
 | 2026-11-29 | corte-024 | paulinholoko | 1601088035 | O PAULINHO PASSOU VERGONHA NA PISTA |
+| 2026-11-30 | corte-025 | alanzoka | 1752171377 | O CHAPÉU DEU LUFA-LUFA E O ALAN SURTOU |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -130,3 +131,17 @@
 | 2936272189@7858 | alanzoka | direção calma à noite, sem pico |
 | 2936272189@3156 | alanzoka | cutscene sugestiva do GTA VI, sem pico |
 | 2936272189@15038 | alanzoka | direção calma, sem pico claro |
+| 349997186 | alanzoka | nudez (BG3) |
+| 1673800495 | alanzoka | Tarkov escuro, sem pico |
+| 3812689091 | alanzoka | sem pico |
+| 4286759981 | alanzoka | conversa, sem pico |
+| 1866635729 | bistecone | IRL de moto, escuro, sem jogo |
+| 3282333104 | dona | cassino/bet |
+| 1027561122 | dona | sem jogo |
+| 1136829332 | kosky | sem jogo |
+| 2337022284 | bistecone | sem jogo |
+| 4025044787 | bistecone | sem jogo |
+| 1688597985 | piuzinho | conversa, sem jogo |
+| 3237906888 | piuzinho | conversa, sem jogo |
+| 3452495751 | piuzinho | conversa, sem jogo |
+| 3819836272 | piuzinho | conversa, sem jogo |
