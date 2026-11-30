@@ -29,6 +29,7 @@
 | 2026-11-30 | corte-027 | snopey | 2932796422@4623 | ELE EMPINOU A MOTO E O GTA 6 COBROU CARO |
 | 2026-11-30 | corte-028 | alanzoka | 1550173618 | ALAN TENTA DESARMAR A BOMBA E SE PERDE NO FIO |
 | 2026-11-30 | corte-029 | coringa (kick) | clip_01M89D9D6HSP9BSSN5H7AMS01P | O CORINGA MATOU A LÚCIA NA CORRIDA DO GTA 6 |
+| 2026-11-30 | corte-030 | paulinholoko | 3973635910 | A REANIMAÇÃO DEU TÃO CERTO QUE VIROU MILAGRE NO GTA RP |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -167,3 +168,13 @@
 | clip_01M87Y2YV6NYRP7EVS2VCD8HC8 | coringa (kick) | sem jogo |
 | clip_01M8BVRZZ65JYKWYQ4Q35TRBZE | coringa (kick) | IRL paintball, xingamento ofensivo |
 | clip_01M830GDHDB4QMAN1QHEDHZGRN | coringa (kick) | paraquedas calmo, sem pico |
+| 1976889355 | alanzoka | cutscene com legenda do jogo, sem pico |
+| 2945392870@1521 | alanzoka | menu do modo foto, sem pico |
+| 2945392870@1996 | alanzoka | cutscene, sem pico |
+| 2356820939 | paulinholoko | jogo some da tela e aparece console (reserva) |
+| 2708140933 | paulinholoko | direção calma, sem pico |
+| 932938147 | paulinholoko | tela de desmaio, sem pico |
+| 3449485307 | snopey | sem jogo |
+| 3793140902 | snopey | sem jogo, fala sexual |
+| 4024734939 | snopey | just chatting |
+| 4178981361 | snopey | just chatting |
