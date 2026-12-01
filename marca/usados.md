@@ -32,6 +32,7 @@
 | 2026-11-30 | corte-030 | paulinholoko | 3973635910 | A REANIMAÇÃO DEU TÃO CERTO QUE VIROU MILAGRE NO GTA RP |
 | 2026-12-01 | corte-031 | alanzoka | 2429464339 | OS TRABALHADORES SE UNIRAM CONTRA O ALAN |
 | 2026-12-01 | corte-032 | forever | 2020876335 | ELE VIU UMA BALEIA E PEDIU SOCORRO |
+| 2026-12-01 | corte-033 | forever | 322192216 | CONTAGEM REGRESSIVA PRA GALINHA BOTAR O OVO |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -185,3 +186,8 @@
 | clip_01M8C9D0J40P7VFXMAR0DM585N | coringa (kick) | academia, cenas sugestivas do GTA VI |
 | clip_01M8825A5GJ3ZMK26DZXHYSS9C | coringa (kick) | sem pico, cutscenes (reserva) |
 | 4027055370 | forever | Minecraft calmo, sem pico |
+| 2039129291 | facada | desktop/TikTok na tela, sem jogo |
+| 2458106640 | facada | just chatting |
+| 438588413 | ricfazeres | nudez (cena do GTA VI) |
+| 521778674 | snopey | nudez (praia) do GTA VI |
+| 1907838222 | forever | Minecraft calmo, sem pico (reserva) |
