@@ -35,6 +35,7 @@
 | 2026-12-01 | corte-033 | forever | 322192216 | CONTAGEM REGRESSIVA PRA GALINHA BOTAR O OVO |
 | 2026-12-01 | corte-034 | paulinholoko | 2686913171 | O PAULINHO ROUBOU UMA FERRARI NO GTA 6 |
 | 2026-12-01 | corte-035 | ricfazeres | 2212740137 | EMPINOU A MOTO NO TELHADO E SAIU RINDO NO GTA 6 |
+| 2026-12-01 | corte-036 | bistecone | 1873491313 | O CROCODILO PEGOU O BISTECONE PELO RABO |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
