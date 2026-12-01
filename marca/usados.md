@@ -36,6 +36,7 @@
 | 2026-12-01 | corte-034 | paulinholoko | 2686913171 | O PAULINHO ROUBOU UMA FERRARI NO GTA 6 |
 | 2026-12-01 | corte-035 | ricfazeres | 2212740137 | EMPINOU A MOTO NO TELHADO E SAIU RINDO NO GTA 6 |
 | 2026-12-01 | corte-036 | bistecone | 1873491313 | O CROCODILO PEGOU O BISTECONE PELO RABO |
+| 2026-12-01 | corte-037 | paulinholoko | 1201837529 | O PLANO DO PAULINHO DEU CERTINHO, DIZ ELE |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -203,3 +204,12 @@
 | 2998990813 | facada | TikTok na tela, xingamento, sem jogo |
 | 4264051111 | alanzoka | legenda queimada, caminhada calma, sem pico |
 | 1501816546 | forever | conversa, sem pico |
+| 1511356934 | ricfazeres | cena sugestiva (biquíni) do GTA VI |
+| 2587398457 | yuuri22 | just chatting, sem jogo |
+| 3422659717 | yuuri22 | just chatting, sem jogo |
+| 3672231345 | snopey | just chatting, sem jogo |
+| 4094663822 | snopey | just chatting, sem jogo |
+| 1310145928 | forever | conversa, sem jogo |
+| 4170418987 | facada | Marvel Rivals de campeonato, sem pico |
+| 3577841219 | forever | Minecraft calmo, sem pico |
+| 3603016684 | paulinholoko | RP calmo, sem pico |
