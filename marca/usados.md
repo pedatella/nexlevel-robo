@@ -37,10 +37,19 @@
 | 2026-12-01 | corte-035 | ricfazeres | 2212740137 | EMPINOU A MOTO NO TELHADO E SAIU RINDO NO GTA 6 |
 | 2026-12-01 | corte-036 | bistecone | 1873491313 | O CROCODILO PEGOU O BISTECONE PELO RABO |
 | 2026-12-01 | corte-037 | paulinholoko | 1201837529 | O PLANO DO PAULINHO DEU CERTINHO, DIZ ELE |
+| 2026-12-01 | corte-038 | coringa (kick) | clip_01M8CWWYY8NJW1GBA0754AEZC5 | O CORINGA NA BALSA MOVIDA A PUM |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
 |---|---|---|
+| 1680766089 | alanzoka | Wukong, quase sem fala, sem pico |
+| 4113527493 | alanzoka | DayZ, sem fala, sem pico |
+| 1540689185 | alanzoka | fala sobre nudez do GTA VI |
+| 4062312141 | alanzoka | MiSide calmo, sem pico |
+| 3013167810 | ricfazeres | lingerie / cena sexual do GTA VI |
+| 1799994330 | ricfazeres | 15 s, palavrão, sem pico |
+| clip_01M89S9PWF3K59ZZP2CCMZD86D | coringa (kick) | violência gráfica do jogo, sem pico claro |
+| clip_01M8M6Q9ECD8SZFPD2ADC7ZY4P | coringa (kick) | direção com menu, sem pico forte (reserva) |
 | 3334394303 | bistecone | fala ofensiva ("gordinha") e agressão a NPC |
 | 4161602460 | facada | fuga calma, sem pico |
 | 2902631987@1146 | paulinholoko | live parada, mostra desktop |
