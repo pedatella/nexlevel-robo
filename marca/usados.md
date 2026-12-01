@@ -33,6 +33,7 @@
 | 2026-12-01 | corte-031 | alanzoka | 2429464339 | OS TRABALHADORES SE UNIRAM CONTRA O ALAN |
 | 2026-12-01 | corte-032 | forever | 2020876335 | ELE VIU UMA BALEIA E PEDIU SOCORRO |
 | 2026-12-01 | corte-033 | forever | 322192216 | CONTAGEM REGRESSIVA PRA GALINHA BOTAR O OVO |
+| 2026-12-01 | corte-034 | paulinholoko | 2686913171 | O PAULINHO ROUBOU UMA FERRARI NO GTA 6 |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -191,3 +192,7 @@
 | 438588413 | ricfazeres | nudez (cena do GTA VI) |
 | 521778674 | snopey | nudez (praia) do GTA VI |
 | 1907838222 | forever | Minecraft calmo, sem pico (reserva) |
+| 108615060 | paulinholoko | cena sexual/nudez do GTA VI |
+| 860108915 | alanzoka | cena sexual do GTA VI |
+| clip_01M8B2V9Q0MYPQ1MFGTZ5449PF | coringa (kick) | sem jogo, só câmera |
+| 2945432770@2454 | alanzoka | live: direção calma, sem pico |
