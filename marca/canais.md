@@ -9,4 +9,6 @@
 - dona → twitch.tv/dona (clipes com muitas views)
 - snopey → twitch.tv/snopey (olheiro: Grand Theft Auto VI)
 - facada → twitch.tv/facada (olheiro: Grand Theft Auto VI)
+- forever → twitch.tv/forever (olheiro: Grand Theft Auto VI, Minecraft)
+- ricfazeres → twitch.tv/ricfazeres (olheiro: Grand Theft Auto VI)
 Bloqueado: cellbit. Pendentes: thedarkness, davyjones (ver autorizacoes/).
