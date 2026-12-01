@@ -30,6 +30,7 @@
 | 2026-11-30 | corte-028 | alanzoka | 1550173618 | ALAN TENTA DESARMAR A BOMBA E SE PERDE NO FIO |
 | 2026-11-30 | corte-029 | coringa (kick) | clip_01M89D9D6HSP9BSSN5H7AMS01P | O CORINGA MATOU A LÚCIA NA CORRIDA DO GTA 6 |
 | 2026-11-30 | corte-030 | paulinholoko | 3973635910 | A REANIMAÇÃO DEU TÃO CERTO QUE VIROU MILAGRE NO GTA RP |
+| 2026-12-01 | corte-031 | alanzoka | 2429464339 | OS TRABALHADORES SE UNIRAM CONTRA O ALAN |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -178,3 +179,5 @@
 | 3793140902 | snopey | sem jogo, fala sexual |
 | 4024734939 | snopey | just chatting |
 | 4178981361 | snopey | just chatting |
+| 2914203060 | alanzoka | cena sexual do GTA VI |
+| 459100407 | alanzoka | nudez/cena sexual do GTA VI |
