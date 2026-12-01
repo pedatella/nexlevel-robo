@@ -34,6 +34,7 @@
 | 2026-12-01 | corte-032 | forever | 2020876335 | ELE VIU UMA BALEIA E PEDIU SOCORRO |
 | 2026-12-01 | corte-033 | forever | 322192216 | CONTAGEM REGRESSIVA PRA GALINHA BOTAR O OVO |
 | 2026-12-01 | corte-034 | paulinholoko | 2686913171 | O PAULINHO ROUBOU UMA FERRARI NO GTA 6 |
+| 2026-12-01 | corte-035 | ricfazeres | 2212740137 | EMPINOU A MOTO NO TELHADO E SAIU RINDO NO GTA 6 |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -196,3 +197,8 @@
 | 860108915 | alanzoka | cena sexual do GTA VI |
 | clip_01M8B2V9Q0MYPQ1MFGTZ5449PF | coringa (kick) | sem jogo, só câmera |
 | 2945432770@2454 | alanzoka | live: direção calma, sem pico |
+| 4260157191 | ricfazeres | carro atropela NPC, sem pico (reserva) |
+| 3337401071 | alanzoka | luta violenta/sugestiva do GTA VI, sem pico |
+| 2998990813 | facada | TikTok na tela, xingamento, sem jogo |
+| 4264051111 | alanzoka | legenda queimada, caminhada calma, sem pico |
+| 1501816546 | forever | conversa, sem pico |
