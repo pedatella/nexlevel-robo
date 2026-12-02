@@ -45,6 +45,7 @@
 | 2026-12-02 | corte-043 | paulinholoko | 3808432534 | O MERGULHO DO PAULINHO TERMINOU EM TUBARÃO |
 | 2026-12-02 | corte-044 | bistecone | 2987390664 | A GARGANTA DO BISTECONE E A QUEDA DE PATINETE |
 | 2026-12-02 | corte-045 | alanzoka | 2832948349 | O ALAN VIU UM OVNI E PEDIU: ME LEVA! |
+| 2026-12-02 | corte-046 | paulinholoko | 1447431881 | O PAULINHO ATROPELOU O CICLISTA E GOSTOU |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -58,6 +59,8 @@
 | clip_01M89S9PWF3K59ZZP2CCMZD86D | coringa (kick) | violência gráfica do jogo, sem pico claro |
 | clip_01M8M6Q9ECD8SZFPD2ADC7ZY4P | coringa (kick) | direção com menu, sem pico forte (reserva) |
 | 3334394303 | bistecone | fala ofensiva ("gordinha") e agressão a NPC |
+| 912489901 | bistecone | legenda queimada e cena de banheiro com corpo; fraco |
+| 3288955987 | bistecone | nudez/fala sobre nudez da personagem no GTA VI |
 | 4161602460 | facada | fuga calma, sem pico |
 | 2902631987@1146 | paulinholoko | live parada, mostra desktop |
 | 2929043292@10012 | bistecone | sem pico, conversa de jogo |
