@@ -38,6 +38,7 @@
 | 2026-12-01 | corte-036 | bistecone | 1873491313 | O CROCODILO PEGOU O BISTECONE PELO RABO |
 | 2026-12-01 | corte-037 | paulinholoko | 1201837529 | O PLANO DO PAULINHO DEU CERTINHO, DIZ ELE |
 | 2026-12-01 | corte-038 | coringa (kick) | clip_01M8CWWYY8NJW1GBA0754AEZC5 | O CORINGA NA BALSA MOVIDA A PUM |
+| 2026-12-02 | corte-039 | alanzoka | 2946293318@12183 | O ALAN GRITOU VAI BATER E A ESTRADA VIROU CAOS |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -222,3 +223,15 @@
 | 4170418987 | facada | Marvel Rivals de campeonato, sem pico |
 | 3577841219 | forever | Minecraft calmo, sem pico |
 | 3603016684 | paulinholoko | RP calmo, sem pico |
+| 2946293318@1196 | alanzoka | menu, VOD mudo |
+| 2946293318@18817 | alanzoka | cutscene sugestiva, sem pico |
+| 2946293318@8026 | alanzoka | direção calma, sem pico |
+| 2946293318@2433 | alanzoka | cena sexual do GTA VI |
+| 2946293318@6764 | alanzoka | loja de biquíni, sem pico |
+| 2946293318@14685 | alanzoka | direção noturna calma, sem pico |
+| 2946293318@28374 | alanzoka | VOD sem voz |
+| 2946484926@11805 | forever | conversa, sem pico |
+| 2946484926@21299 | forever | pedido de entrega, sem jogo |
+| 973557962 | snopey | fala ofensiva e cena sugestiva do GTA VI |
+| 2295750547 | ricfazeres | cena sexual do GTA VI |
+| 1645995085 | forever | Minecraft calmo, sem pico |
