@@ -44,6 +44,7 @@
 | 2026-12-02 | corte-042 | forever | 2515562766 | “EU FIZ A ESCOLHA ERRADA” O FOREVER NÃO ENTRA NA CASA |
 | 2026-12-02 | corte-043 | paulinholoko | 3808432534 | O MERGULHO DO PAULINHO TERMINOU EM TUBARÃO |
 | 2026-12-02 | corte-044 | bistecone | 2987390664 | A GARGANTA DO BISTECONE E A QUEDA DE PATINETE |
+| 2026-12-02 | corte-045 | alanzoka | 2832948349 | O ALAN VIU UM OVNI E PEDIU: ME LEVA! |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -260,3 +261,8 @@
 | 3452678029 | forever | conversa pessoal, sem pico |
 | 3955994862 | forever | assunto de relacionamento, Minecraft, sem pico forte |
 | 1517954642 | forever | Minecraft calmo, sem pico |
+| 975763287 | paulinholoko | cena sexual/BDSM do GTA VI |
+| 107069100 | alanzoka | mesma cena do chapéu do 025, repetida |
+| 1997787831 | alanzoka | sem pico forte (reserva) |
+| 2877346812 | alanzoka | sem pico forte (reserva) |
+| 3210059783 | alanzoka | patinete, sem fala, sem pico claro (reserva) |
