@@ -43,6 +43,7 @@
 | 2026-12-02 | corte-041 | paulinholoko | 2884332938 | ELE SÓ QUERIA COMPRAR UM CARRO E DEU CAOS |
 | 2026-12-02 | corte-042 | forever | 2515562766 | “EU FIZ A ESCOLHA ERRADA” O FOREVER NÃO ENTRA NA CASA |
 | 2026-12-02 | corte-043 | paulinholoko | 3808432534 | O MERGULHO DO PAULINHO TERMINOU EM TUBARÃO |
+| 2026-12-02 | corte-044 | bistecone | 2987390664 | A GARGANTA DO BISTECONE E A QUEDA DE PATINETE |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -255,3 +256,7 @@
 | 3299653267 | paulinholoko | sem pico claro (reserva) |
 | 2086539165 | bistecone | nudez no início, legenda queimada |
 | 477993928 | bistecone | sem jogo, legenda queimada |
+| 2644095907 | alanzoka | planetário calmo, sem pico |
+| 3452678029 | forever | conversa pessoal, sem pico |
+| 3955994862 | forever | assunto de relacionamento, Minecraft, sem pico forte |
+| 1517954642 | forever | Minecraft calmo, sem pico |
