@@ -41,6 +41,7 @@
 | 2026-12-02 | corte-039 | alanzoka | 2946293318@12183 | O ALAN GRITOU VAI BATER E A ESTRADA VIROU CAOS |
 | 2026-12-02 | corte-040 | alanzoka | 2634208906 | “VOU DORMIR QUANDO EU MORRER”, DISSE ELE |
 | 2026-12-02 | corte-041 | paulinholoko | 2884332938 | ELE SÓ QUERIA COMPRAR UM CARRO E DEU CAOS |
+| 2026-12-02 | corte-042 | forever | 2515562766 | “EU FIZ A ESCOLHA ERRADA” O FOREVER NÃO ENTRA NA CASA |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -242,3 +243,12 @@
 | clip_01M8P3JZY76FN4NESK4GVE981R | coringa (kick) | cena sugestiva do GTA VI, sem pico |
 | 4244338011 | paulinholoko | carro calmo, sem pico forte (reserva) |
 | 493033076 | paulinholoko | helicóptero, sem pico forte (reserva) |
+| 25053770 | paulinholoko | RP, fala sobre prostituição, sem pico |
+| 1158253145 | snopey | nudez (chuveiro) do GTA VI |
+| 359947532 | ricfazeres | cena sugestiva, fala vulgar, sem pico |
+| 2912482675 | facada | morte calma por jacaré, sem reação |
+| 3827774522 | bistecone | fala sexual explícita |
+| 4050003632 | bistecone | fala vulgar, sem pico |
+| 171451591 | bistecone | fuga calma, sem reação forte (reserva) |
+| 985250922 | bistecone | esbarra em NPC mulher, sem pico (reserva) |
+| 3299653267 | paulinholoko | sem pico claro (reserva) |
