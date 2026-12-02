@@ -40,6 +40,7 @@
 | 2026-12-01 | corte-038 | coringa (kick) | clip_01M8CWWYY8NJW1GBA0754AEZC5 | O CORINGA NA BALSA MOVIDA A PUM |
 | 2026-12-02 | corte-039 | alanzoka | 2946293318@12183 | O ALAN GRITOU VAI BATER E A ESTRADA VIROU CAOS |
 | 2026-12-02 | corte-040 | alanzoka | 2634208906 | “VOU DORMIR QUANDO EU MORRER”, DISSE ELE |
+| 2026-12-02 | corte-041 | paulinholoko | 2884332938 | ELE SÓ QUERIA COMPRAR UM CARRO E DEU CAOS |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -237,3 +238,7 @@
 | 2295750547 | ricfazeres | cena sexual do GTA VI |
 | 1645995085 | forever | Minecraft calmo, sem pico |
 | 2024255431 | bistecone | xingamento ofensivo na fala, carro calmo, sem pico |
+| 1288232005 | ricfazeres | menu e mergulho, sem pico |
+| clip_01M8P3JZY76FN4NESK4GVE981R | coringa (kick) | cena sugestiva do GTA VI, sem pico |
+| 4244338011 | paulinholoko | carro calmo, sem pico forte (reserva) |
+| 493033076 | paulinholoko | helicóptero, sem pico forte (reserva) |
