@@ -42,6 +42,7 @@
 | 2026-12-02 | corte-040 | alanzoka | 2634208906 | “VOU DORMIR QUANDO EU MORRER”, DISSE ELE |
 | 2026-12-02 | corte-041 | paulinholoko | 2884332938 | ELE SÓ QUERIA COMPRAR UM CARRO E DEU CAOS |
 | 2026-12-02 | corte-042 | forever | 2515562766 | “EU FIZ A ESCOLHA ERRADA” O FOREVER NÃO ENTRA NA CASA |
+| 2026-12-02 | corte-043 | paulinholoko | 3808432534 | O MERGULHO DO PAULINHO TERMINOU EM TUBARÃO |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -252,3 +253,5 @@
 | 171451591 | bistecone | fuga calma, sem reação forte (reserva) |
 | 985250922 | bistecone | esbarra em NPC mulher, sem pico (reserva) |
 | 3299653267 | paulinholoko | sem pico claro (reserva) |
+| 2086539165 | bistecone | nudez no início, legenda queimada |
+| 477993928 | bistecone | sem jogo, legenda queimada |
