@@ -50,6 +50,7 @@
 | 2026-12-03 | corte-048 | ricfazeres | 4065321085 | O URSO ATACOU O CAMINHÃO E O RIC GRITOU: VOU MORRER |
 | 2026-12-03 | corte-049 | paulinholoko | 3159006164 | O PAULO DESMAIOU E O BONECO FICOU BOIANDO |
 | 2026-12-03 | corte-050 | bistecone | 1717109571 | ELE PEDIU PRO TIGRÃO SAIR DO QUARTO E FOI IGNORADO |
+| 2026-12-03 | corte-051 | forever | 1915607740 | O FOREVER NÃO AGUENTOU A MORTE DO FOOLISH |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -296,3 +297,10 @@
 | 2941674530@13471 | forever | live: só inventário de Minecraft, sem pico |
 | 1621866417 | bistecone | drogas na cena, legenda queimada, sem pico |
 | 2448909773 | ricfazeres | briga calma de NPC, sem pico |
+| 40538074 | paulinholoko | anúncio de aposta (Stake) na tela, cena escura |
+| 1104635084 | paulinholoko | sem jogo, desktop |
+| 2685014771 | paulinholoko | pouco jogo, reação calma (reserva) |
+| 3669467211 | paulinholoko | direção calma, sem pico |
+| 3916406972 | paulinholoko | cena confusa, sem pico |
+| 125577286 | forever | Minecraft calmo, sem pico |
+| 2717676289 | forever | inventário, sem pico |
