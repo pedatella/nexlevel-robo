@@ -51,6 +51,7 @@
 | 2026-12-03 | corte-049 | paulinholoko | 3159006164 | O PAULO DESMAIOU E O BONECO FICOU BOIANDO |
 | 2026-12-03 | corte-050 | bistecone | 1717109571 | ELE PEDIU PRO TIGRÃO SAIR DO QUARTO E FOI IGNORADO |
 | 2026-12-03 | corte-051 | forever | 1915607740 | O FOREVER NÃO AGUENTOU A MORTE DO FOOLISH |
+| 2026-12-03 | corte-052 | paulinholoko | 3908380624 | A CONVERSA NA TERRA CHEROKEE TERMINOU ASSIM NO RED DEAD |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -304,3 +305,5 @@
 | 3916406972 | paulinholoko | cena confusa, sem pico |
 | 125577286 | forever | Minecraft calmo, sem pico |
 | 2717676289 | forever | inventário, sem pico |
+| 3027371074 | bistecone | piada religiosa (Jesus vs. demônio), meme de padre |
+| 4176155875 | paulinholoko | xingamento ofensivo (aparência), curto |
