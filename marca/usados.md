@@ -48,6 +48,7 @@
 | 2026-12-02 | corte-046 | paulinholoko | 1447431881 | O PAULINHO ATROPELOU O CICLISTA E GOSTOU |
 | 2026-12-03 | corte-047 | alanzoka | 2947219185@22090 | O ALAN ZEROU O GTA 6 E QUER DELETAR A CONTA |
 | 2026-12-03 | corte-048 | ricfazeres | 4065321085 | O URSO ATACOU O CAMINHÃO E O RIC GRITOU: VOU MORRER |
+| 2026-12-03 | corte-049 | paulinholoko | 3159006164 | O PAULO DESMAIOU E O BONECO FICOU BOIANDO |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -283,3 +284,9 @@
 | 2436720567 | alanzoka | publi de loja (Kabum) |
 | 1604821974 | alanzoka | just chatting |
 | 4138792543 | ricfazeres | corrida iRacing, sem pico |
+| 172677046 | alanzoka | cena sexual (piscina) do GTA VI |
+| 2458050722 | alanzoka | cena sexual/nudez (piscina), fala sexual |
+| 4022144969 | alanzoka | cena sexual (quarto) do GTA VI |
+| 502742567 | paulinholoko | cutscene sem reação, sem pico |
+| 2008338860 | forever | Minecraft, conversa calma |
+| 3133567901 | forever | Minecraft, conversa calma |
