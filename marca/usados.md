@@ -49,6 +49,7 @@
 | 2026-12-03 | corte-047 | alanzoka | 2947219185@22090 | O ALAN ZEROU O GTA 6 E QUER DELETAR A CONTA |
 | 2026-12-03 | corte-048 | ricfazeres | 4065321085 | O URSO ATACOU O CAMINHÃO E O RIC GRITOU: VOU MORRER |
 | 2026-12-03 | corte-049 | paulinholoko | 3159006164 | O PAULO DESMAIOU E O BONECO FICOU BOIANDO |
+| 2026-12-03 | corte-050 | bistecone | 1717109571 | ELE PEDIU PRO TIGRÃO SAIR DO QUARTO E FOI IGNORADO |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -290,3 +291,8 @@
 | 502742567 | paulinholoko | cutscene sem reação, sem pico |
 | 2008338860 | forever | Minecraft, conversa calma |
 | 3133567901 | forever | Minecraft, conversa calma |
+| 3976731821 | bistecone | just chatting, sem jogo (pais aparecem) |
+| 3075611416 | bistecone | just chatting, edit/vip, sem jogo |
+| 2941674530@13471 | forever | live: só inventário de Minecraft, sem pico |
+| 1621866417 | bistecone | drogas na cena, legenda queimada, sem pico |
+| 2448909773 | ricfazeres | briga calma de NPC, sem pico |
