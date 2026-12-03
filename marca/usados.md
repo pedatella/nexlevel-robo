@@ -47,6 +47,7 @@
 | 2026-12-02 | corte-045 | alanzoka | 2832948349 | O ALAN VIU UM OVNI E PEDIU: ME LEVA! |
 | 2026-12-02 | corte-046 | paulinholoko | 1447431881 | O PAULINHO ATROPELOU O CICLISTA E GOSTOU |
 | 2026-12-03 | corte-047 | alanzoka | 2947219185@22090 | O ALAN ZEROU O GTA 6 E QUER DELETAR A CONTA |
+| 2026-12-03 | corte-048 | ricfazeres | 4065321085 | O URSO ATACOU O CAMINHÃO E O RIC GRITOU: VOU MORRER |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -270,3 +271,15 @@
 | 1997787831 | alanzoka | sem pico forte (reserva) |
 | 2877346812 | alanzoka | sem pico forte (reserva) |
 | 3210059783 | alanzoka | patinete, sem fala, sem pico claro (reserva) |
+| 826500737 | paulinholoko | tiroteio confuso de RP, sem pico claro (reserva) |
+| 253927761 | facada | publi de bet na tela e cena sugestiva |
+| 2562284792 | paulinholoko | fala ofensiva/sexual |
+| 4230769055 | paulinholoko | fala sexual |
+| 2035499053 | forever | Minecraft calmo, sem pico |
+| 1282343555 | forever | sem pico |
+| 2280145632 | paulinholoko | sem fala, sem pico |
+| 3308412234 | alanzoka | just chatting, publi |
+| 541983011 | alanzoka | just chatting |
+| 2436720567 | alanzoka | publi de loja (Kabum) |
+| 1604821974 | alanzoka | just chatting |
+| 4138792543 | ricfazeres | corrida iRacing, sem pico |
