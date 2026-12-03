@@ -46,6 +46,7 @@
 | 2026-12-02 | corte-044 | bistecone | 2987390664 | A GARGANTA DO BISTECONE E A QUEDA DE PATINETE |
 | 2026-12-02 | corte-045 | alanzoka | 2832948349 | O ALAN VIU UM OVNI E PEDIU: ME LEVA! |
 | 2026-12-02 | corte-046 | paulinholoko | 1447431881 | O PAULINHO ATROPELOU O CICLISTA E GOSTOU |
+| 2026-12-03 | corte-047 | alanzoka | 2947219185@22090 | O ALAN ZEROU O GTA 6 E QUER DELETAR A CONTA |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
