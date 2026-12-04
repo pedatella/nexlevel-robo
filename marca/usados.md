@@ -52,6 +52,7 @@
 | 2026-12-03 | corte-050 | bistecone | 1717109571 | ELE PEDIU PRO TIGRÃO SAIR DO QUARTO E FOI IGNORADO |
 | 2026-12-03 | corte-051 | forever | 1915607740 | O FOREVER NÃO AGUENTOU A MORTE DO FOOLISH |
 | 2026-12-03 | corte-052 | paulinholoko | 3908380624 | A CONVERSA NA TERRA CHEROKEE TERMINOU ASSIM NO RED DEAD |
+| 2026-12-04 | corte-053 | alanzoka | 2948181791@7843 | ELE ESQUECEU DE SALVAR NO THIEF E PAGOU CARO |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -307,3 +308,6 @@
 | 2717676289 | forever | inventário, sem pico |
 | 3027371074 | bistecone | piada religiosa (Jesus vs. demônio), meme de padre |
 | 4176155875 | paulinholoko | xingamento ofensivo (aparência), curto |
+| 1213587432 | alanzoka | barco calmo, sem pico |
+| 2948181791@1389 | alanzoka | live: pescaria calma, sem pico |
+| 2948181791@24136 | alanzoka | live: Rocket League sem pico forte (reserva) |
