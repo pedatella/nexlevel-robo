@@ -56,6 +56,7 @@
 | 2026-12-04 | corte-054 | coringa (kick) | clip_01M8M6KCQA46AC0CD7DVSAYJV9 | CHAMARAM O THOR E ELA PULOU DA PONTE |
 | 2026-12-04 | corte-055 | coringa (kick) | clip_01M8ZSDN2AQ4MT0EYKTQZ0JQS9 | CLUTCH NO VALORANT / FOI SORTE OU HABILIDADE? |
 | 2026-12-04 | corte-056 | alanzoka | 1976889355 | O ALAN PEDIU SILÊNCIO PRO HOMEM NA ESTRADA |
+| 2026-12-04 | corte-057 | ricfazeres | 3267306817 | O RIC SÓ QUERIA AJUDAR E OLHA NO QUE DEU |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -323,3 +324,6 @@
 | 459100407 | alanzoka | cena sexual/nudez do GTA VI |
 | 1671336372 | alanzoka | cena de nudez/sensual do GTA VI |
 | 593161209 | alanzoka | cena com Mandy, sem pico |
+| 4110975571 | bistecone | avião explodindo ao longe, calmo, sem pico (reserva) |
+| 2917202883 | bistecone | gameplay com taco, fala censurada, sem pico |
+| 1721084812 | bistecone | gameplay calma, sem fala, sem pico |
