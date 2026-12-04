@@ -54,6 +54,7 @@
 | 2026-12-03 | corte-052 | paulinholoko | 3908380624 | A CONVERSA NA TERRA CHEROKEE TERMINOU ASSIM NO RED DEAD |
 | 2026-12-04 | corte-053 | alanzoka | 2948181791@7843 | ELE ESQUECEU DE SALVAR NO THIEF E PAGOU CARO |
 | 2026-12-04 | corte-054 | coringa (kick) | clip_01M8M6KCQA46AC0CD7DVSAYJV9 | CHAMARAM O THOR E ELA PULOU DA PONTE |
+| 2026-12-04 | corte-055 | coringa (kick) | clip_01M8ZSDN2AQ4MT0EYKTQZ0JQS9 | CLUTCH NO VALORANT / FOI SORTE OU HABILIDADE? |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
