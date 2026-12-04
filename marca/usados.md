@@ -53,10 +53,16 @@
 | 2026-12-03 | corte-051 | forever | 1915607740 | O FOREVER NÃO AGUENTOU A MORTE DO FOOLISH |
 | 2026-12-03 | corte-052 | paulinholoko | 3908380624 | A CONVERSA NA TERRA CHEROKEE TERMINOU ASSIM NO RED DEAD |
 | 2026-12-04 | corte-053 | alanzoka | 2948181791@7843 | ELE ESQUECEU DE SALVAR NO THIEF E PAGOU CARO |
+| 2026-12-04 | corte-054 | coringa (kick) | clip_01M8M6KCQA46AC0CD7DVSAYJV9 | CHAMARAM O THOR E ELA PULOU DA PONTE |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
 |---|---|---|
+| clip_01M8M67SG08HJ3CNV0T83W4H6T | coringa (kick) | helicóptero quase sem fala, sem pico |
+| 2673455542 | ricfazeres | conversa, sem jogo |
+| 2948343430@621 | forever | live: arte anime seminua e conversa, sem jogo |
+| 2948343430@3181 | forever | live: menu e navegador, sem pico |
+| 2948343430@8303 | forever | live: Minecraft sem reação, sem pico |
 | 1680766089 | alanzoka | Wukong, quase sem fala, sem pico |
 | 4113527493 | alanzoka | DayZ, sem fala, sem pico |
 | 1540689185 | alanzoka | fala sobre nudez do GTA VI |
