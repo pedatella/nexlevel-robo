@@ -57,10 +57,22 @@
 | 2026-12-04 | corte-055 | coringa (kick) | clip_01M8ZSDN2AQ4MT0EYKTQZ0JQS9 | CLUTCH NO VALORANT / FOI SORTE OU HABILIDADE? |
 | 2026-12-04 | corte-056 | alanzoka | 1976889355 | O ALAN PEDIU SILÊNCIO PRO HOMEM NA ESTRADA |
 | 2026-12-04 | corte-057 | ricfazeres | 3267306817 | O RIC SÓ QUERIA AJUDAR E OLHA NO QUE DEU |
+| 2026-12-04 | corte-058 | facada | 3522015913 | O FACADA TENTANDO CONTROLAR O PRESÍDIO |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
 |---|---|---|
+| clip_01M8Q757AZ6BBXK4D4S90NW55T | coringa (kick) | evento Kings League, sem jogo |
+| clip_01M8FKE8GS4F5JM4SNAWNSFEMG | coringa (kick) | casamento, sem jogo |
+| clip_01M8WY3FHDJZCEE8AE5MKS9EWX | coringa (kick) | celular na câmera, sem jogo |
+| 2829522953 | alanzoka | Rocket League, só menus, sem pico |
+| 3454225630 | dona | cassino (roleta) |
+| 2064393976 | piuzinho | reação a anime, sem jogo |
+| 2020995426 | piuzinho | GTA RP calmo, sem pico |
+| 982253174 | kosky | IRL, sem jogo |
+| 717290237 | kosky | chat de vídeo aleatório, sem jogo |
+| 2850339833 | kosky | IRL na rua, sem jogo |
+| 3920216348 | alanzoka | cena de boate/sensual do GTA VI |
 | clip_01M8M67SG08HJ3CNV0T83W4H6T | coringa (kick) | helicóptero quase sem fala, sem pico |
 | 2673455542 | ricfazeres | conversa, sem jogo |
 | 2948343430@621 | forever | live: arte anime seminua e conversa, sem jogo |
