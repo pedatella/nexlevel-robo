@@ -55,6 +55,7 @@
 | 2026-12-04 | corte-053 | alanzoka | 2948181791@7843 | ELE ESQUECEU DE SALVAR NO THIEF E PAGOU CARO |
 | 2026-12-04 | corte-054 | coringa (kick) | clip_01M8M6KCQA46AC0CD7DVSAYJV9 | CHAMARAM O THOR E ELA PULOU DA PONTE |
 | 2026-12-04 | corte-055 | coringa (kick) | clip_01M8ZSDN2AQ4MT0EYKTQZ0JQS9 | CLUTCH NO VALORANT / FOI SORTE OU HABILIDADE? |
+| 2026-12-04 | corte-056 | alanzoka | 1976889355 | O ALAN PEDIU SILÊNCIO PRO HOMEM NA ESTRADA |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -318,3 +319,7 @@
 | 1213587432 | alanzoka | barco calmo, sem pico |
 | 2948181791@1389 | alanzoka | live: pescaria calma, sem pico |
 | 2948181791@24136 | alanzoka | live: Rocket League sem pico forte (reserva) |
+| 2458050722 | alanzoka | cena sexual/biquíni do GTA VI |
+| 459100407 | alanzoka | cena sexual/nudez do GTA VI |
+| 1671336372 | alanzoka | cena de nudez/sensual do GTA VI |
+| 593161209 | alanzoka | cena com Mandy, sem pico |
