@@ -64,6 +64,7 @@
 | 2026-12-05 | corte-062 | bistecone | 3189872970 | A SENHORA PASSOU VERGONHA / NO GTA 6 |
 | 2026-12-05 | corte-063 | paulinholoko | 2837432892 | O BOPE ALINHADO E A TRETA NO GTA RP |
 | 2026-12-05 | corte-064 | paulinholoko | 1111401958 | O PAULINHO PEGOU FOGO / E NÃO PAROU DE RIR NO RP |
+| 2026-12-05 | corte-065 | paulinholoko | 3931771739 | PEDIRAM UM MÉDICO NO POSTO E ELE RIU DE NERVOSO |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -373,3 +374,13 @@
 | 1603832849 | alanzoka | R.E.P.O. escuro, fala ininteligível, sem pico |
 | 244852620 | snopey | (repetido) nudez GTA VI |
 | 2788126949 | paulinholoko | headset na webcam, sem jogo |
+| 1511356934 | ricfazeres | cena sugestiva (já descartado antes) |
+| 2288945871 | forever | só conversa, sem jogo |
+| 1916131093 | forever | só conversa, sem jogo |
+| 1718395942 | alanzoka | cena sexual/BDSM do GTA VI |
+| 2496440979 | alanzoka | reação a vídeo, sem jogo |
+| 3542372517 | bistecone | cena sexual (vídeo na tela) |
+| 1731466131 | paulinholoko | edição de vídeo, sem jogo |
+| 3325331157 | paulinholoko | moto calma 50 s, sem pico (reserva) |
+| 649545266 | paulinholoko | tiroteio de RP sem pico claro (reserva) |
+| 2228790248 | paulinholoko | tela de desmaio, sem pico |
