@@ -68,6 +68,7 @@
 | 2026-12-05 | corte-066 | alanzoka | 53530308 | O HELICÓPTERO DO ALAN / BUGOU DE VEZ NO GTA 6 |
 | 2026-12-05 | corte-067 | piuzinho | 2749322198 | O HELICÓPTERO EXPLODIU / E O PIUZINHO SÓ RIU |
 | 2026-12-05 | corte-068 | alanzoka | 1456207487 | APERTOU PRA ATENDER O CELULAR / E SE JOGOU DO CARRO NO GTA 6 |
+| 2026-12-05 | corte-069 | alanzoka | 1342826165 | ALAN CHEGOU NA GLOBAL ELITE / E NÃO SEGUROU A RISADA |
 
 
 ## Clipes descartados (nunca usar)
@@ -400,3 +401,11 @@
 | 3670815091 | piuzinho | RP calmo, sem pico |
 | 57440652 | piuzinho | FIFA com publi de bet (Stake) |
 | 980752284 | piuzinho | só conversa, sem jogo |
+| 1171171793 | bistecone | IRL em lanchonete, sem jogo |
+| 3852351141 | bistecone | just chatting, sem jogo |
+| 1910413584 | alanzoka | conversa, sem jogo |
+| 1184826967 | dona | IRL, sem jogo |
+| 3977587977 | forever | Minecraft calmo, sem pico |
+| 939442406 | forever | inventário Minecraft, sem pico |
+| 2914466373 | yuuri22 | just chatting |
+| 3943941982 | yuuri22 | cassino virtual (proibido) |
