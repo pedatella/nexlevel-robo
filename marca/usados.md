@@ -59,6 +59,7 @@
 | 2026-12-04 | corte-057 | ricfazeres | 3267306817 | O RIC SÓ QUERIA AJUDAR E OLHA NO QUE DEU |
 | 2026-12-04 | corte-058 | facada | 3522015913 | O FACADA TENTANDO CONTROLAR O PRESÍDIO |
 | 2026-12-05 | corte-059 | alanzoka | 1246600683 | O ALAN MORREU PRO CARA DE 12 ANOS |
+| 2026-12-05 | corte-060 | bistecone | 3139168397 | O BISTECONE NÃO SEGUROU A RISADA NA LIVE |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -345,3 +346,7 @@
 | clip_01M8Z0NJ0X0CVV55NK11BSSW71 | coringa (kick) | publi de camisa/loja |
 | 2948657889 | forever | Minecraft confuso, sem pico claro (reserva) |
 | 742215743 | forever | RP em outra língua, sem pico verificável (reserva) |
+| 13247864 | paulinholoko | primeiro assalto do GTA VI, quase sem fala, sem pico (reserva) |
+| 352648901 | paulinholoko | só menus de configuração do GTA VI |
+| clip_01M8ZGDPAB7Z4HXYK12EAPECJT | coringa (kick) | IRL no Japão, sem jogo |
+| clip_01M8VH9SDXJ9KE320A1CQH8C7B | coringa (kick) | fuga calma no GTA VI, sem pico |
