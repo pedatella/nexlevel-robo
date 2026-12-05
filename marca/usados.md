@@ -58,6 +58,7 @@
 | 2026-12-04 | corte-056 | alanzoka | 1976889355 | O ALAN PEDIU SILÊNCIO PRO HOMEM NA ESTRADA |
 | 2026-12-04 | corte-057 | ricfazeres | 3267306817 | O RIC SÓ QUERIA AJUDAR E OLHA NO QUE DEU |
 | 2026-12-04 | corte-058 | facada | 3522015913 | O FACADA TENTANDO CONTROLAR O PRESÍDIO |
+| 2026-12-05 | corte-059 | alanzoka | 1246600683 | O ALAN MORREU PRO CARA DE 12 ANOS |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -339,3 +340,8 @@
 | 4110975571 | bistecone | avião explodindo ao longe, calmo, sem pico (reserva) |
 | 2917202883 | bistecone | gameplay com taco, fala censurada, sem pico |
 | 1721084812 | bistecone | gameplay calma, sem fala, sem pico |
+| 2975301129 | alanzoka | cena sugestiva (biquínis/naturistas) do GTA VI |
+| clip_01M8Z9END0TBSMZG2H0VPX7XPX | coringa (kick) | sem jogo, namorada e celular |
+| clip_01M8Z0NJ0X0CVV55NK11BSSW71 | coringa (kick) | publi de camisa/loja |
+| 2948657889 | forever | Minecraft confuso, sem pico claro (reserva) |
+| 742215743 | forever | RP em outra língua, sem pico verificável (reserva) |
