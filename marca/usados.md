@@ -63,6 +63,7 @@
 | 2026-12-05 | corte-061 | bistecone | 2549649908 | BRIGA DO NADA NO GTA 6 / E O BISTECONE ELIMINOU OS TRÊS |
 | 2026-12-05 | corte-062 | bistecone | 3189872970 | A SENHORA PASSOU VERGONHA / NO GTA 6 |
 | 2026-12-05 | corte-063 | paulinholoko | 2837432892 | O BOPE ALINHADO E A TRETA NO GTA RP |
+| 2026-12-05 | corte-064 | paulinholoko | 1111401958 | O PAULINHO PEGOU FOGO / E NÃO PAROU DE RIR NO RP |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -369,3 +370,6 @@
 | 3795748835 | bistecone | chat falando de polêmica, sem jogo |
 | 1579980461 | alanzoka | cutscene, sem pico |
 | 2870429160 | alanzoka | cutscene, sem pico |
+| 1603832849 | alanzoka | R.E.P.O. escuro, fala ininteligível, sem pico |
+| 244852620 | snopey | (repetido) nudez GTA VI |
+| 2788126949 | paulinholoko | headset na webcam, sem jogo |
