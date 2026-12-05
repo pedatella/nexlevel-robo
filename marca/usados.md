@@ -62,6 +62,7 @@
 | 2026-12-05 | corte-060 | bistecone | 3139168397 | O BISTECONE NÃO SEGUROU A RISADA NA LIVE |
 | 2026-12-05 | corte-061 | bistecone | 2549649908 | BRIGA DO NADA NO GTA 6 / E O BISTECONE ELIMINOU OS TRÊS |
 | 2026-12-05 | corte-062 | bistecone | 3189872970 | A SENHORA PASSOU VERGONHA / NO GTA 6 |
+| 2026-12-05 | corte-063 | paulinholoko | 2837432892 | O BOPE ALINHADO E A TRETA NO GTA RP |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
