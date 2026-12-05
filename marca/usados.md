@@ -61,6 +61,7 @@
 | 2026-12-05 | corte-059 | alanzoka | 1246600683 | O ALAN MORREU PRO CARA DE 12 ANOS |
 | 2026-12-05 | corte-060 | bistecone | 3139168397 | O BISTECONE NÃO SEGUROU A RISADA NA LIVE |
 | 2026-12-05 | corte-061 | bistecone | 2549649908 | BRIGA DO NADA NO GTA 6 / E O BISTECONE ELIMINOU OS TRÊS |
+| 2026-12-05 | corte-062 | bistecone | 3189872970 | A SENHORA PASSOU VERGONHA / NO GTA 6 |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -360,3 +361,10 @@
 | 3003734684 | snopey | TikTok na tela, sem jogo |
 | 581396263 | dona | just chatting |
 | 3535793292 | alanzoka | música, 20 s, sem pico |
+| 530562352 | forever | assistindo TikTok, legenda queimada, sem jogo |
+| clip_01M8P3JZY76FN4NESK4GVE981R | coringa (kick) | cena sexual de jogo é o assunto |
+| 3263175913 | tioorochitwitch | reação a vídeo do YouTube, sem jogo |
+| 482701292 | piuzinho | reação a vídeo do YouTube, sem jogo |
+| 3795748835 | bistecone | chat falando de polêmica, sem jogo |
+| 1579980461 | alanzoka | cutscene, sem pico |
+| 2870429160 | alanzoka | cutscene, sem pico |
