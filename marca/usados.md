@@ -66,6 +66,7 @@
 | 2026-12-05 | corte-064 | paulinholoko | 1111401958 | O PAULINHO PEGOU FOGO / E NÃO PAROU DE RIR NO RP |
 | 2026-12-05 | corte-065 | paulinholoko | 3931771739 | PEDIRAM UM MÉDICO NO POSTO E ELE RIU DE NERVOSO |
 | 2026-12-05 | corte-066 | alanzoka | 53530308 | O HELICÓPTERO DO ALAN / BUGOU DE VEZ NO GTA 6 |
+| 2026-12-05 | corte-067 | piuzinho | 2749322198 | O HELICÓPTERO EXPLODIU / E O PIUZINHO SÓ RIU |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -386,3 +387,14 @@
 | 649545266 | paulinholoko | tiroteio de RP sem pico claro (reserva) |
 | 2228790248 | paulinholoko | tela de desmaio, sem pico |
 | 108318203 | kosky | IRL em restaurante, sem jogo, sem pico |
+| 3758158839 | facada | unboxing de bebida, sem jogo |
+| 2769512068 | facada | RP calmo e menu de gráficos, sem pico |
+| 5443450 | dona | cassino/bet (proibido) |
+| 3409130989 | yuuri22 | reação a TikTok, sem jogo |
+| 1775074392 | snopey | videochamada, sem jogo |
+| clip_01M8ZS1CHH0SGWKT4PHCDJTV61 | coringa (kick) | vídeo de câmera com passarinho morto, sem jogo |
+| 1782154749 | kosky | só webcams, sem jogo |
+| 3040332247 | kosky | só webcams, sem jogo |
+| 3670815091 | piuzinho | RP calmo, sem pico |
+| 57440652 | piuzinho | FIFA com publi de bet (Stake) |
+| 980752284 | piuzinho | só conversa, sem jogo |
