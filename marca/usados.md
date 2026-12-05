@@ -60,6 +60,7 @@
 | 2026-12-04 | corte-058 | facada | 3522015913 | O FACADA TENTANDO CONTROLAR O PRESÍDIO |
 | 2026-12-05 | corte-059 | alanzoka | 1246600683 | O ALAN MORREU PRO CARA DE 12 ANOS |
 | 2026-12-05 | corte-060 | bistecone | 3139168397 | O BISTECONE NÃO SEGUROU A RISADA NA LIVE |
+| 2026-12-05 | corte-061 | bistecone | 2549649908 | BRIGA DO NADA NO GTA 6 / E O BISTECONE ELIMINOU OS TRÊS |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -350,3 +351,12 @@
 | 352648901 | paulinholoko | só menus de configuração do GTA VI |
 | clip_01M8ZGDPAB7Z4HXYK12EAPECJT | coringa (kick) | IRL no Japão, sem jogo |
 | clip_01M8VH9SDXJ9KE320A1CQH8C7B | coringa (kick) | fuga calma no GTA VI, sem pico |
+| 1389397233 | facada | cutscene de diálogo, sem pico |
+| 4194135845 | facada | cutscene sugestiva, sem pico |
+| 4147392073 | paulinholoko | cutscene, sem pico |
+| 2646233476 | paulinholoko | explicação do GTA 6, sem jogo |
+| 2778160596 | alanzoka | Zelda, conversa sem pico |
+| 2298875218 | snopey | fotos sugestivas na tela |
+| 3003734684 | snopey | TikTok na tela, sem jogo |
+| 581396263 | dona | just chatting |
+| 3535793292 | alanzoka | música, 20 s, sem pico |
