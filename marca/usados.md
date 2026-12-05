@@ -65,6 +65,7 @@
 | 2026-12-05 | corte-063 | paulinholoko | 2837432892 | O BOPE ALINHADO E A TRETA NO GTA RP |
 | 2026-12-05 | corte-064 | paulinholoko | 1111401958 | O PAULINHO PEGOU FOGO / E NÃO PAROU DE RIR NO RP |
 | 2026-12-05 | corte-065 | paulinholoko | 3931771739 | PEDIRAM UM MÉDICO NO POSTO E ELE RIU DE NERVOSO |
+| 2026-12-05 | corte-066 | alanzoka | 53530308 | O HELICÓPTERO DO ALAN / BUGOU DE VEZ NO GTA 6 |
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
@@ -384,3 +385,4 @@
 | 3325331157 | paulinholoko | moto calma 50 s, sem pico (reserva) |
 | 649545266 | paulinholoko | tiroteio de RP sem pico claro (reserva) |
 | 2228790248 | paulinholoko | tela de desmaio, sem pico |
+| 108318203 | kosky | IRL em restaurante, sem jogo, sem pico |
