@@ -67,6 +67,8 @@
 | 2026-12-05 | corte-065 | paulinholoko | 3931771739 | PEDIRAM UM MÉDICO NO POSTO E ELE RIU DE NERVOSO |
 | 2026-12-05 | corte-066 | alanzoka | 53530308 | O HELICÓPTERO DO ALAN / BUGOU DE VEZ NO GTA 6 |
 | 2026-12-05 | corte-067 | piuzinho | 2749322198 | O HELICÓPTERO EXPLODIU / E O PIUZINHO SÓ RIU |
+| 2026-12-05 | corte-068 | alanzoka | 1456207487 | APERTOU PRA ATENDER O CELULAR / E SE JOGOU DO CARRO NO GTA 6 |
+
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
