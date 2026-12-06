@@ -72,11 +72,19 @@
 | 2026-12-05 | corte-070 | alanzoka | 1434526682 | ELE PERGUNTOU SE DAVA PRA SALVAR / E DEU SUSTO |
 | 2026-12-06 | corte-071 | paulinholoko | 1830594033 | A BRIGA DE RUA NO GTA 6 TERMINOU COM A POLÍCIA |
 | 2026-12-06 | corte-072 | alanzoka | 1693768573 | LIBERTARAM A BALEIA NO GTA 6 / E DEU TUDO ERRADO |
+| 2026-12-06 | corte-073 | alanzoka | 2204674162 | MORREU PRA LAGOSTA E NÃO PAROU DE RIR |
 
 
 ## Clipes descartados (nunca usar)
 | clipe | criador | motivo |
 |---|---|---|
+| 1358519006 | alanzoka | cena sexual/nudez do jogo |
+| 206312390 | alanzoka | nudez (praia) do GTA VI |
+| 1672270686 | yuuri22 | cassino/bet |
+| 1592429236 | piuzinho | gameplay calma, sem pico |
+| 4196130979 | snopey | just chatting, sem jogo |
+| 734815431 | snopey | just chatting, sem jogo |
+| 727531102 | forever | Minecraft calmo, sem pico |
 | clip_01M8Q757AZ6BBXK4D4S90NW55T | coringa (kick) | evento Kings League, sem jogo |
 | clip_01M8FKE8GS4F5JM4SNAWNSFEMG | coringa (kick) | casamento, sem jogo |
 | clip_01M8WY3FHDJZCEE8AE5MKS9EWX | coringa (kick) | celular na câmera, sem jogo |
