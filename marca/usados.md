@@ -75,6 +75,7 @@
 | 2026-12-06 | corte-073 | alanzoka | 2204674162 | MORREU PRA LAGOSTA E NÃO PAROU DE RIR |
 | 2026-12-06 | corte-074 | bistecone | 3631645639 | BISTECONE ACHOU UMA ESCAVADEIRA NO GTA 6 |
 | 2026-12-06 | corte-075 | bistecone | 3355757760 | O JASON SE METEU NUMA / BRIGA DE ÔNIBUS NO GTA 6 |
+| 2026-12-06 | corte-076 | alanzoka | 343620727 | O ALAN NÃO AGUENTOU / A CENA DO MACACO NO GTA 6 |
 
 
 ## Clipes descartados (nunca usar)
@@ -436,3 +437,8 @@
 | clip_01M9252S6PXV70VEPPXJ92MJSY | coringa (kick) | just chatting, sem jogo |
 | 2015225142 | dona | conversa, sem jogo |
 | 3984527306 | dona | conversa, sem jogo |
+| 3692387135 | alanzoka | mesma cena do OVNI do corte-045 |
+| 3801843005 | alanzoka | barco calmo, sem pico |
+| 3595340859 | alanzoka | cena sem pico claro |
+| 422216496 | alanzoka | escuro, sem pico |
+| 3887200385 | ricfazeres | avião, sem pico |
