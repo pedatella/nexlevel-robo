@@ -74,6 +74,7 @@
 | 2026-12-06 | corte-072 | alanzoka | 1693768573 | LIBERTARAM A BALEIA NO GTA 6 / E DEU TUDO ERRADO |
 | 2026-12-06 | corte-073 | alanzoka | 2204674162 | MORREU PRA LAGOSTA E NÃO PAROU DE RIR |
 | 2026-12-06 | corte-074 | bistecone | 3631645639 | BISTECONE ACHOU UMA ESCAVADEIRA NO GTA 6 |
+| 2026-12-06 | corte-075 | bistecone | 3355757760 | O JASON SE METEU NUMA / BRIGA DE ÔNIBUS NO GTA 6 |
 
 
 ## Clipes descartados (nunca usar)
@@ -431,3 +432,7 @@
 | 4172360897 | facada | nudez do GTA VI e menu, sem pico |
 | 630194136 | bistecone | fala ofensiva (pobre/mendigo), violência com NPC |
 | 2494695484 | ricfazeres | boate calma, sem pico |
+| 3794583075 | ricfazeres | academia calma, sem pico |
+| clip_01M9252S6PXV70VEPPXJ92MJSY | coringa (kick) | just chatting, sem jogo |
+| 2015225142 | dona | conversa, sem jogo |
+| 3984527306 | dona | conversa, sem jogo |
