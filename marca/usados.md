@@ -70,6 +70,7 @@
 | 2026-12-05 | corte-068 | alanzoka | 1456207487 | APERTOU PRA ATENDER O CELULAR / E SE JOGOU DO CARRO NO GTA 6 |
 | 2026-12-05 | corte-069 | alanzoka | 1342826165 | ALAN CHEGOU NA GLOBAL ELITE / E NÃO SEGUROU A RISADA |
 | 2026-12-05 | corte-070 | alanzoka | 1434526682 | ELE PERGUNTOU SE DAVA PRA SALVAR / E DEU SUSTO |
+| 2026-12-06 | corte-071 | paulinholoko | 1830594033 | A BRIGA DE RUA NO GTA 6 TERMINOU COM A POLÍCIA |
 
 
 ## Clipes descartados (nunca usar)
@@ -410,3 +411,10 @@
 | 939442406 | forever | inventário Minecraft, sem pico |
 | 2914466373 | yuuri22 | just chatting |
 | 3943941982 | yuuri22 | cassino virtual (proibido) |
+
+| 2033508062 | paulinholoko | barco calmo, sem pico (reserva) |
+| 409451828 | paulinholoko | carro com faíscas, calmo, sem pico (reserva) |
+| 4267501762 | facada | só webcam, sem jogo |
+| 2376047411 | forever | Minecraft, só fala de meta |
+| 4239213048 | snopey | painel de doação, sem jogo |
+| 4122191207 | ricfazeres | direção calma, sem pico |
