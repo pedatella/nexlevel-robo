@@ -76,6 +76,7 @@
 | 2026-12-06 | corte-074 | bistecone | 3631645639 | BISTECONE ACHOU UMA ESCAVADEIRA NO GTA 6 |
 | 2026-12-06 | corte-075 | bistecone | 3355757760 | O JASON SE METEU NUMA / BRIGA DE ÔNIBUS NO GTA 6 |
 | 2026-12-06 | corte-076 | alanzoka | 343620727 | O ALAN NÃO AGUENTOU / A CENA DO MACACO NO GTA 6 |
+| 2026-12-06 | corte-077 | forever | 2932202083 | SE TODO MUNDO ESTÁ DOENTE / NINGUÉM ESTÁ DOENTE |
 
 
 ## Clipes descartados (nunca usar)
@@ -442,3 +443,11 @@
 | 3595340859 | alanzoka | cena sem pico claro |
 | 422216496 | alanzoka | escuro, sem pico |
 | 3887200385 | ricfazeres | avião, sem pico |
+| 52479502 | snopey | cena sexual (quarto) do GTA VI |
+| 2758356977 | snopey | cutscene com cena sugestiva, sem pico |
+| 3022413669 | yuuri22 | cassino |
+| 3386380709 | yuuri22 | cassino |
+| 268587563 | paulinholoko | cassino/slots |
+| 1069038358 | paulinholoko | Roblox/cena imprópria na imagem, sem pico |
+| 4255428354 | ricfazeres | cutscene com legenda queimada, sem pico |
+| 455581944 | paulinholoko | caiaque calmo, legenda queimada, sem pico |
