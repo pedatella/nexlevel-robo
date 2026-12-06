@@ -77,6 +77,7 @@
 | 2026-12-06 | corte-075 | bistecone | 3355757760 | O JASON SE METEU NUMA / BRIGA DE ÔNIBUS NO GTA 6 |
 | 2026-12-06 | corte-076 | alanzoka | 343620727 | O ALAN NÃO AGUENTOU / A CENA DO MACACO NO GTA 6 |
 | 2026-12-06 | corte-077 | forever | 2932202083 | SE TODO MUNDO ESTÁ DOENTE / NINGUÉM ESTÁ DOENTE |
+| 2026-12-06 | corte-078 | alanzoka | 425205396 | ELE NÃO QUIS MATAR / OS PILOTOS NO GTA 6 |
 
 
 ## Clipes descartados (nunca usar)
