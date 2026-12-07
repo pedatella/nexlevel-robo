@@ -80,6 +80,7 @@
 | 2026-12-06 | corte-078 | alanzoka | 425205396 | ELE NÃO QUIS MATAR / OS PILOTOS NO GTA 6 |
 | 2026-12-07 | corte-079 | snopey | 3292006364 | O SNOPEY VIU UM AVIÃO / CAINDO NO GTA 6 |
 | 2026-12-07 | corte-080 | alanzoka | 409451828 | A RODA DA FERRARI PEGOU FOGO NO GTA 6 |
+| 2026-12-07 | corte-081 | paulinholoko | 265394220 | ELE XINGOU O MECÂNICO / E DESMAIOU NO GTA RP |
 
 
 ## Clipes descartados (nunca usar)
@@ -468,3 +469,9 @@
 | 38309976 | piuzinho | anime, sem jogo |
 | 1213587432 | alanzoka | barco calmo, sem pico |
 | 2033508062 | paulinholoko | barco calmo, sem pico |
+| 2313480840 | bistecone | just chatting, sem jogo |
+| 859401287 | bistecone | just chatting, sem jogo |
+| 3111960493 | paulinholoko | GTA RP, reação fraca, sem pico |
+| 979759884 | forever | Minecraft em inglês, sem pico claro |
+| clip_01M8ZRFRRR9Y4DFSE8PWZP9X2B | coringa (kick) | Valorant calmo, sem pico |
+| clip_01M8WY32XHZTMFSTHBZMSWZAEB | coringa (kick) | just chatting, sem jogo |
