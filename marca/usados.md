@@ -83,6 +83,7 @@
 | 2026-12-07 | corte-081 | paulinholoko | 265394220 | ELE XINGOU O MECÂNICO / E DESMAIOU NO GTA RP |
 | 2026-12-07 | corte-082 | ricfazeres | 1229868362 | O RIC DEU UMA SURRA / NO RED DEAD |
 | 2026-12-07 | corte-083 | bistecone | 3644316336 | AVISOU QUE IA DAR NO CANTO / E DEU NO CANTO NO FORTNITE |
+| 2026-12-07 | corte-084 | alanzoka | 4542910 | FUGIU DA POLÍCIA NO GTA 6 / E ACABOU DEBAIXO D'ÁGUA |
 
 
 ## Clipes descartados (nunca usar)
