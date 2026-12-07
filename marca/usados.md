@@ -82,6 +82,7 @@
 | 2026-12-07 | corte-080 | alanzoka | 409451828 | A RODA DA FERRARI PEGOU FOGO NO GTA 6 |
 | 2026-12-07 | corte-081 | paulinholoko | 265394220 | ELE XINGOU O MECÂNICO / E DESMAIOU NO GTA RP |
 | 2026-12-07 | corte-082 | ricfazeres | 1229868362 | O RIC DEU UMA SURRA / NO RED DEAD |
+| 2026-12-07 | corte-083 | bistecone | 3644316336 | AVISOU QUE IA DAR NO CANTO / E DEU NO CANTO NO FORTNITE |
 
 
 ## Clipes descartados (nunca usar)
