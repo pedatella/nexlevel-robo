@@ -84,6 +84,7 @@
 | 2026-12-07 | corte-082 | ricfazeres | 1229868362 | O RIC DEU UMA SURRA / NO RED DEAD |
 | 2026-12-07 | corte-083 | bistecone | 3644316336 | AVISOU QUE IA DAR NO CANTO / E DEU NO CANTO NO FORTNITE |
 | 2026-12-07 | corte-084 | alanzoka | 4542910 | FUGIU DA POLÍCIA NO GTA 6 / E ACABOU DEBAIXO D'ÁGUA |
+| 2026-12-07 | corte-085 | alanzoka | 107069100 | A CENA DA GAIOLA NO GTA 6 / DEIXOU O ALAN SURTADO |
 
 
 ## Clipes descartados (nunca usar)
@@ -486,3 +487,16 @@
 | 62131056 | facada | menu de configurações, sem pico |
 | 87721588 | facada | IRL, sem jogo |
 | 1632650882 | bistecone | painel da live, sem jogo |
+| 1132931339 | bistecone | gameplay calma, legenda queimada, sem pico |
+| 2033508062 | paulinholoko | barco calmo, sem pico |
+| 455581944 | paulinholoko | caiaque calmo, sem pico |
+| 108615060 | paulinholoko | cena sexual/biquíni do GTA VI |
+| 438588413 | ricfazeres | nudez/cena sexual do GTA VI |
+| 4262615885 | paulinholoko | stealth sem fala, sem pico (reserva) |
+| 4122191207 | ricfazeres | direção calma, sem pico |
+| 1943311124 | bistecone | só conversa, sem jogo |
+| 3431860154 | coringa (kick) | nudez/cena sexual do GTA VI |
+| 521778674 | snopey | nudez do GTA VI |
+| 975763287 | alanzoka | cena sexual/BDSM do GTA VI |
+| 2946652592 | alanzoka | menus do Arkheron, sem pico |
+| 3801843005 | alanzoka | barco calmo, sem pico (reserva) |
