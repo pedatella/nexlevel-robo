@@ -85,6 +85,7 @@
 | 2026-12-07 | corte-083 | bistecone | 3644316336 | AVISOU QUE IA DAR NO CANTO / E DEU NO CANTO NO FORTNITE |
 | 2026-12-07 | corte-084 | alanzoka | 4542910 | FUGIU DA POLÍCIA NO GTA 6 / E ACABOU DEBAIXO D'ÁGUA |
 | 2026-12-07 | corte-085 | alanzoka | 107069100 | A CENA DA GAIOLA NO GTA 6 / DEIXOU O ALAN SURTADO |
+| 2026-12-07 | corte-086 | ricfazeres | 3267306817 | ABRIU A PORTA DO CARRO / E FEZ CENA DE CRIME |
 
 
 ## Clipes descartados (nunca usar)
@@ -500,3 +501,7 @@
 | 975763287 | alanzoka | cena sexual/BDSM do GTA VI |
 | 2946652592 | alanzoka | menus do Arkheron, sem pico |
 | 3801843005 | alanzoka | barco calmo, sem pico (reserva) |
+| 1511356934 | ricfazeres | nudez/cena sexual do GTA VI |
+| 1288232005 | ricfazeres | menu do jogo, sem pico |
+| 1231868985 | facada | just chatting, sem jogo |
+| 3804263776 | facada | just chatting, sem jogo |
