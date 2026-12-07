@@ -81,6 +81,7 @@
 | 2026-12-07 | corte-079 | snopey | 3292006364 | O SNOPEY VIU UM AVIÃO / CAINDO NO GTA 6 |
 | 2026-12-07 | corte-080 | alanzoka | 409451828 | A RODA DA FERRARI PEGOU FOGO NO GTA 6 |
 | 2026-12-07 | corte-081 | paulinholoko | 265394220 | ELE XINGOU O MECÂNICO / E DESMAIOU NO GTA RP |
+| 2026-12-07 | corte-082 | ricfazeres | 1229868362 | O RIC DEU UMA SURRA / NO RED DEAD |
 
 
 ## Clipes descartados (nunca usar)
@@ -475,3 +476,11 @@
 | 979759884 | forever | Minecraft em inglês, sem pico claro |
 | clip_01M8ZRFRRR9Y4DFSE8PWZP9X2B | coringa (kick) | Valorant calmo, sem pico |
 | clip_01M8WY32XHZTMFSTHBZMSWZAEB | coringa (kick) | just chatting, sem jogo |
+| 3682835261 | yuuri22 | fundo de cassino, sem jogo |
+| 4173045601 | yuuri22 | just chatting, sem jogo |
+| 3138495182 | snopey | just chatting, sem jogo |
+| 2253364819 | alanzoka | pokémon cards, sem jogo |
+| 2093514337 | facada | criação de personagem, sem pico |
+| 62131056 | facada | menu de configurações, sem pico |
+| 87721588 | facada | IRL, sem jogo |
+| 1632650882 | bistecone | painel da live, sem jogo |
