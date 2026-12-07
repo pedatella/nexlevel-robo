@@ -79,6 +79,7 @@
 | 2026-12-06 | corte-077 | forever | 2932202083 | SE TODO MUNDO ESTÁ DOENTE / NINGUÉM ESTÁ DOENTE |
 | 2026-12-06 | corte-078 | alanzoka | 425205396 | ELE NÃO QUIS MATAR / OS PILOTOS NO GTA 6 |
 | 2026-12-07 | corte-079 | snopey | 3292006364 | O SNOPEY VIU UM AVIÃO / CAINDO NO GTA 6 |
+| 2026-12-07 | corte-080 | alanzoka | 409451828 | A RODA DA FERRARI PEGOU FOGO NO GTA 6 |
 
 
 ## Clipes descartados (nunca usar)
@@ -453,3 +454,17 @@
 | 1069038358 | paulinholoko | Roblox/cena imprópria na imagem, sem pico |
 | 4255428354 | ricfazeres | cutscene com legenda queimada, sem pico |
 | 455581944 | paulinholoko | caiaque calmo, legenda queimada, sem pico |
+| 1511356934 | ricfazeres | cena sugestiva (biquíni) do GTA VI |
+| 1756861924 | snopey | loja de biquíni do GTA VI, sem pico |
+| 244852620 | snopey | cena sexual do GTA VI e palavrão |
+| 2706557299 | snopey | gore do GTA VI |
+| 1579980461 | alanzoka | cutscene seminu, sem reação |
+| 172677046 | alanzoka | gameplay calma, legenda queimada |
+| 4122191207 | ricfazeres | direção calma, sem pico |
+| 1885883277 | paulinholoko | live parada, desktop |
+| 1590163213 | paulinholoko | GTA RP sem pico |
+| 2068146283 | alanzoka | Just Chatting, sem jogo |
+| 3207199881 | snopey | Fortnite, sem jogo na tela |
+| 38309976 | piuzinho | anime, sem jogo |
+| 1213587432 | alanzoka | barco calmo, sem pico |
+| 2033508062 | paulinholoko | barco calmo, sem pico |
