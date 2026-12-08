@@ -89,6 +89,7 @@
 | 2026-12-08 | corte-087 | alanzoka | 2952168613@20397 | ELE TOMOU UM DANO FEIO / E A GUARDA CHAMOU: LADRÃO! |
 | 2026-12-08 | corte-088 | coringa (kick) | clip_01M978FNM8SJBJ3Z6187BQXJGN | O STEG ENCAROU UM SUMÔ / E O CORINGA SURTOU |
 | 2026-12-08 | corte-089 | paulinholoko | 789408831 | BATEU NA MÃO DO PAULO / E ESTÁ CLASSIFICADO |
+| 2026-12-08 | corte-090 | coringa (kick) | clip_01M978C461TWVY5GB400F71CD2 | ELE ENCAROU UM SUMÔ / E O CORINGA CHOROU DE RIR |
 
 
 ## Clipes descartados (nunca usar)
@@ -520,3 +521,7 @@
 | 2494695484 | ricfazeres | bar do GTA VI, sem pico |
 | 3332101451 | paulinholoko | anúncio de aposta (Stake) na tela |
 | 2607887687 | kosky | Enigma of Fear, cena escura, sem pico |
+| clip_01M97BMC6FTES3E3B2YH1ZKQC9 | coringa (kick) | IRL na rua, sem pico |
+| 2458106640 | facada | just chatting, sem jogo |
+| 3233542665 | paulinholoko | barco calmo, sem pico |
+| 2195407724 | paulinholoko | stealth escuro, sem pico |
