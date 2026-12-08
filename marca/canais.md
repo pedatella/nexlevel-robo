@@ -11,4 +11,6 @@
 - facada → twitch.tv/facada (olheiro: Grand Theft Auto VI)
 - forever → twitch.tv/forever (olheiro: Grand Theft Auto VI, Minecraft)
 - ricfazeres → twitch.tv/ricfazeres (olheiro: Grand Theft Auto VI)
+- fragger_sandropt → twitch.tv/fragger_sandropt (olheiro: Fortnite)
+- aspaszin → twitch.tv/aspaszin (olheiro: VALORANT)
 Bloqueado: cellbit. Pendentes: thedarkness, davyjones (ver autorizacoes/).
