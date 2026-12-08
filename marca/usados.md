@@ -87,6 +87,7 @@
 | 2026-12-07 | corte-085 | alanzoka | 107069100 | A CENA DA GAIOLA NO GTA 6 / DEIXOU O ALAN SURTADO |
 | 2026-12-07 | corte-086 | ricfazeres | 3267306817 | ABRIU A PORTA DO CARRO / E FEZ CENA DE CRIME |
 | 2026-12-08 | corte-087 | alanzoka | 2952168613@20397 | ELE TOMOU UM DANO FEIO / E A GUARDA CHAMOU: LADRÃO! |
+| 2026-12-08 | corte-088 | coringa (kick) | clip_01M978FNM8SJBJ3Z6187BQXJGN | O STEG ENCAROU UM SUMÔ / E O CORINGA SURTOU |
 
 
 ## Clipes descartados (nunca usar)
@@ -512,3 +513,7 @@
 | 3833557126 | alanzoka | cena sexual do GTA VI |
 | 4231023687 | alanzoka | quase sem fala, sem pico |
 | 2952168613@20648 | alanzoka | Thief: só caminhada, sem pico |
+| clip_01M925HTK25Z5Z20S9F5124YPZ | coringa (kick) | reação a trailer, sem pico (reserva) |
+| clip_01M8SDDX7NQKTD754H4N442787 | coringa (kick) | Kings League com publi, sem pico |
+| clip_01M97D2DW35RZVXVVQ3XBDHV8Y | coringa (kick) | IRL, não usado |
+| 2494695484 | ricfazeres | bar do GTA VI, sem pico |
