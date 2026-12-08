@@ -93,6 +93,7 @@
 | 2026-12-08 | corte-091 | aspaszin | 1446589651 | O ASPAS NÃO ERRA NADA / NESSE CLUTCH DO VALORANT |
 | 2026-12-08 | corte-092 | coringa (kick) | clip_01M979C3B2N4W59GY2XW9A4M0P | O JAPONÊS NÃO ACREDITOU / QUE ELE ERA AMIGO DO NEY |
 | 2026-12-08 | corte-093 | alanzoka | 3692387135 | ELE CARREGOU UM ALIEN / E O OVNI APARECEU NO GTA 6 |
+| 2026-12-08 | corte-094 | ricfazeres | 3267306817 | ERA SÓ AJUDAR / E VIROU CENA DE CRIME |
 
 
 ## Clipes descartados (nunca usar)
@@ -541,3 +542,7 @@
 | 3783994039 | bistecone | IRL Papai Noel no posto, sem pico (reserva) |
 | 3196453385 | fragger_sandropt | Fortnite, só conversa, sem pico (reserva) |
 | clip_01M97JHG4YV039R1THJA3ZYGEF | coringa (kick) | IRL, xingamento na fala |
+| 3386380709 | yuuri22 | cassino virtual |
+| 398850401 | yuuri22 | cassino virtual |
+| 4173045601 | yuuri22 | cassino virtual |
+| 2391971253 | yuuri22 | cassino (slot) |
