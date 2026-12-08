@@ -92,6 +92,7 @@
 | 2026-12-08 | corte-090 | coringa (kick) | clip_01M978C461TWVY5GB400F71CD2 | ELE ENCAROU UM SUMÔ / E O CORINGA CHOROU DE RIR |
 | 2026-12-08 | corte-091 | aspaszin | 1446589651 | O ASPAS NÃO ERRA NADA / NESSE CLUTCH DO VALORANT |
 | 2026-12-08 | corte-092 | coringa (kick) | clip_01M979C3B2N4W59GY2XW9A4M0P | O JAPONÊS NÃO ACREDITOU / QUE ELE ERA AMIGO DO NEY |
+| 2026-12-08 | corte-093 | alanzoka | 3692387135 | ELE CARREGOU UM ALIEN / E O OVNI APARECEU NO GTA 6 |
 
 
 ## Clipes descartados (nunca usar)
@@ -198,6 +199,14 @@
 | 4083858420 | snopey | just chatting, publi/xingamentos |
 | 3407108354 | snopey | cena sugestiva, sem pico |
 | 3292006364 | snopey | sem pico forte, legenda queimada (reserva) |
+| 1243556384 | alanzoka | strip club do GTA VI |
+| 4262615885 | paulinholoko | legenda queimada, calmo, sem pico |
+| 459100407 | alanzoka | cena sexual do GTA VI |
+| 108615060 | paulinholoko | personagem seminua do GTA VI, legenda queimada |
+| 975763287 | paulinholoko | cena sexual/BDSM do GTA VI |
+| 1501816546 | forever | fala sobre amarrar/quarto, sem pico |
+| 2717676289 | forever | Minecraft calmo, sem pico |
+| 1282343555 | forever | Minecraft sem fala, sem pico |
 | 2927116113@5422 | bistecone | fala sexual, sem pico |
 | 2927116113@6426 | bistecone | gameplay calma, sem pico |
 | 1447431881 | paulinholoko | gameplay calmo, sem pico |
