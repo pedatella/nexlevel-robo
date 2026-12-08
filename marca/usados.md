@@ -86,6 +86,7 @@
 | 2026-12-07 | corte-084 | alanzoka | 4542910 | FUGIU DA POLÍCIA NO GTA 6 / E ACABOU DEBAIXO D'ÁGUA |
 | 2026-12-07 | corte-085 | alanzoka | 107069100 | A CENA DA GAIOLA NO GTA 6 / DEIXOU O ALAN SURTADO |
 | 2026-12-07 | corte-086 | ricfazeres | 3267306817 | ABRIU A PORTA DO CARRO / E FEZ CENA DE CRIME |
+| 2026-12-08 | corte-087 | alanzoka | 2952168613@20397 | ELE TOMOU UM DANO FEIO / E A GUARDA CHAMOU: LADRÃO! |
 
 
 ## Clipes descartados (nunca usar)
@@ -505,3 +506,9 @@
 | 1288232005 | ricfazeres | menu do jogo, sem pico |
 | 1231868985 | facada | just chatting, sem jogo |
 | 3804263776 | facada | just chatting, sem jogo |
+| clip_01M96Y3GKA21CR0FVER3TCR386 | coringa (kick) | IRL, sem jogo |
+| clip_01M978QN6N2RM6DW42YS2C19RR | coringa (kick) | IRL, sem jogo |
+| 4285398470 | bistecone | just chatting, sem jogo |
+| 3833557126 | alanzoka | cena sexual do GTA VI |
+| 4231023687 | alanzoka | quase sem fala, sem pico |
+| 2952168613@20648 | alanzoka | Thief: só caminhada, sem pico |
