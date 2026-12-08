@@ -94,6 +94,7 @@
 | 2026-12-08 | corte-092 | coringa (kick) | clip_01M979C3B2N4W59GY2XW9A4M0P | O JAPONÊS NÃO ACREDITOU / QUE ELE ERA AMIGO DO NEY |
 | 2026-12-08 | corte-093 | alanzoka | 3692387135 | ELE CARREGOU UM ALIEN / E O OVNI APARECEU NO GTA 6 |
 | 2026-12-08 | corte-094 | ricfazeres | 3267306817 | ERA SÓ AJUDAR / E VIROU CENA DE CRIME |
+| 2026-12-08 | corte-095 | aspaszin | 1397123531 | ELE FEZ UM PENTAKILL / E NÃO PAROU POR AÍ |
 
 
 ## Clipes descartados (nunca usar)
@@ -546,3 +547,7 @@
 | 398850401 | yuuri22 | cassino virtual |
 | 4173045601 | yuuri22 | cassino virtual |
 | 2391971253 | yuuri22 | cassino (slot) |
+| 2217452721 | alanzoka | Very Safe Dino Park, 29 s, sem pico |
+| 3100991509 | alanzoka | cutscene final calma, sem pico |
+| 2819307989 | alanzoka | cutscene final calma, sem pico |
+| 19227835 | alanzoka | créditos do jogo, sem pico |
