@@ -91,6 +91,7 @@
 | 2026-12-08 | corte-089 | paulinholoko | 789408831 | BATEU NA MÃO DO PAULO / E ESTÁ CLASSIFICADO |
 | 2026-12-08 | corte-090 | coringa (kick) | clip_01M978C461TWVY5GB400F71CD2 | ELE ENCAROU UM SUMÔ / E O CORINGA CHOROU DE RIR |
 | 2026-12-08 | corte-091 | aspaszin | 1446589651 | O ASPAS NÃO ERRA NADA / NESSE CLUTCH DO VALORANT |
+| 2026-12-08 | corte-092 | coringa (kick) | clip_01M979C3B2N4W59GY2XW9A4M0P | O JAPONÊS NÃO ACREDITOU / QUE ELE ERA AMIGO DO NEY |
 
 
 ## Clipes descartados (nunca usar)
@@ -528,3 +529,6 @@
 | 2195407724 | paulinholoko | stealth escuro, sem pico |
 | 1784960367 | tioorochi | removido da lista; bikini no fim |
 | 3736310320 | tioorochi | criador removido |
+| 3783994039 | bistecone | IRL Papai Noel no posto, sem pico (reserva) |
+| 3196453385 | fragger_sandropt | Fortnite, só conversa, sem pico (reserva) |
+| clip_01M97JHG4YV039R1THJA3ZYGEF | coringa (kick) | IRL, xingamento na fala |
