@@ -88,6 +88,7 @@
 | 2026-12-07 | corte-086 | ricfazeres | 3267306817 | ABRIU A PORTA DO CARRO / E FEZ CENA DE CRIME |
 | 2026-12-08 | corte-087 | alanzoka | 2952168613@20397 | ELE TOMOU UM DANO FEIO / E A GUARDA CHAMOU: LADRÃO! |
 | 2026-12-08 | corte-088 | coringa (kick) | clip_01M978FNM8SJBJ3Z6187BQXJGN | O STEG ENCAROU UM SUMÔ / E O CORINGA SURTOU |
+| 2026-12-08 | corte-089 | paulinholoko | 789408831 | BATEU NA MÃO DO PAULO / E ESTÁ CLASSIFICADO |
 
 
 ## Clipes descartados (nunca usar)
@@ -517,3 +518,5 @@
 | clip_01M8SDDX7NQKTD754H4N442787 | coringa (kick) | Kings League com publi, sem pico |
 | clip_01M97D2DW35RZVXVVQ3XBDHV8Y | coringa (kick) | IRL, não usado |
 | 2494695484 | ricfazeres | bar do GTA VI, sem pico |
+| 3332101451 | paulinholoko | anúncio de aposta (Stake) na tela |
+| 2607887687 | kosky | Enigma of Fear, cena escura, sem pico |
