@@ -102,6 +102,7 @@
 | 2026-12-09 | corte-100 | bistecone | 353663079 | O BISTECONE SE DEU MAL / NA BRIGA DO GTA 6 |
 | 2026-12-09 | corte-101 | aspaszin | 3012326349 | O ASPAS NÃO AGUENTOU E EXPLODIU DE RIR NO VALORANT |
 | 2026-12-09 | corte-102 | paulinholoko | 2728354381 | O CARRO DO PAULINHO / EXPLODIU NO TÚNEL DO RP |
+| 2026-12-09 | corte-103 | paulinholoko | 1590163213 | A TRETA NO PÁTIO DO PRESÍDIO / TERMINOU COM O PAULO DESMAIADO |
 
 
 ## Clipes descartados (nunca usar)
@@ -589,3 +590,14 @@
 | 2953124580@2444 | aspaszin | live: só menu de inventário, sem pico |
 | 2953124580@2691 | aspaszin | live: pré-round calmo, sem pico |
 | 4122191207 | ricfazeres | GTA VI calmo, sem pico |
+| clip_01M8Z9END0TBSMZG2H0VPX7XPX | coringa (kick) | namorada/celular, sem jogo |
+| clip_01M9AS2MY3KZD6RVD3RACHFNMW | coringa (kick) | IRL no Japão, sem jogo |
+| clip_01M96Y3GKA21CR0FVER3TCR386 | coringa (kick) | IRL em loja, sem jogo |
+| 1231868985 | facada | navegador/TikTok, sem jogo |
+| 3804263776 | facada | navegador, sem jogo |
+| 1943311124 | paulinholoko | só conversa, sem jogo |
+| 1511356934 | ricfazeres | cena sugestiva (biquíni) do GTA VI |
+| 1288232005 | ricfazeres | 30 s, legenda queimada, fraco |
+| 2725882945 | aspaszin | Valorant sem pico |
+| 1885883277 | paulinholoko | menus de carregamento, sem jogo |
+| 4193147145 | paulinholoko | sem fala, sem pico |
