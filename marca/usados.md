@@ -98,6 +98,7 @@
 | 2026-12-09 | corte-096 | fragger_sandropt | 3855419397 | O 1V1 DO FORTNITE / E TERMINOU ASSIM |
 | 2026-12-09 | corte-097 | alanzoka | 1520764222 | PARA DE ACELERAR, DINO! / O ALAN PERDEU A CALMA |
 | 2026-12-09 | corte-098 | alanzoka | 422216496 | O JASON SUBIU NO AVIÃO / E O ALAN RIU DE NERVOSO |
+| 2026-12-09 | corte-099 | alanzoka | 938585498 | “MEU CARRO NÃO LIGA!” / DISSE ELE CERCADO DE ZUMBI |
 
 
 ## Clipes descartados (nunca usar)
@@ -569,3 +570,6 @@
 | 19227835 | alanzoka | créditos do jogo, sem pico |
 | 3228469390 | bistecone | just chatting, sem jogo |
 | 172677046 | alanzoka | gameplay calma, sem pico |
+| 255859107 | bistecone | agressão a morador de rua no jogo, tom ofensivo |
+| 3885654449 | ricfazeres | telas pretas, sem pico |
+| clip_01M97WKYG18F13J7DET8Q3F8RM | coringa (kick) | IRL no Japão, sem jogo |
