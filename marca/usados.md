@@ -96,6 +96,7 @@
 | 2026-12-08 | corte-094 | ricfazeres | 3267306817 | ERA SÓ AJUDAR / E VIROU CENA DE CRIME |
 | 2026-12-08 | corte-095 | aspaszin | 1397123531 | ELE FEZ UM PENTAKILL / E NÃO PAROU POR AÍ |
 | 2026-12-09 | corte-096 | fragger_sandropt | 3855419397 | O 1V1 DO FORTNITE / E TERMINOU ASSIM |
+| 2026-12-09 | corte-097 | alanzoka | 1520764222 | PARA DE ACELERAR, DINO! / O ALAN PERDEU A CALMA |
 
 
 ## Clipes descartados (nunca usar)
@@ -552,3 +553,5 @@
 | 3100991509 | alanzoka | cutscene final calma, sem pico |
 | 2819307989 | alanzoka | cutscene final calma, sem pico |
 | 19227835 | alanzoka | créditos do jogo, sem pico |
+| 3228469390 | bistecone | just chatting, sem jogo |
+| 172677046 | alanzoka | gameplay calma, sem pico |
