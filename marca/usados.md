@@ -97,6 +97,7 @@
 | 2026-12-08 | corte-095 | aspaszin | 1397123531 | ELE FEZ UM PENTAKILL / E NÃO PAROU POR AÍ |
 | 2026-12-09 | corte-096 | fragger_sandropt | 3855419397 | O 1V1 DO FORTNITE / E TERMINOU ASSIM |
 | 2026-12-09 | corte-097 | alanzoka | 1520764222 | PARA DE ACELERAR, DINO! / O ALAN PERDEU A CALMA |
+| 2026-12-09 | corte-098 | alanzoka | 422216496 | O JASON SUBIU NO AVIÃO / E O ALAN RIU DE NERVOSO |
 
 
 ## Clipes descartados (nunca usar)
@@ -198,6 +199,19 @@
 | 1756861924 | snopey | loja de biquíni do GTA VI |
 | 2934852559@25459 | snopey | nudez do GTA VI (live) |
 | 1671336372 | alanzoka | cena sexual/nudez (bronzeador) do GTA VI |
+| 2494695484 | ricfazeres | bar escuro, sem fala, sem pico |
+| 3885654449 | ricfazeres | sem fala, sem pico |
+| 2960961861 | paulinholoko | legenda queimada, sem pico |
+| 2458106640 | facada | sem jogo, tela de TikTok |
+| 3100991509 | alanzoka | cutscene sem reação, sem pico |
+| 172677046 | alanzoka | gameplay calmo, sem pico |
+| 2946652592 | alanzoka | Arkheron, sem jogo claro |
+| 1590163213 | paulinholoko | RP escuro, sem pico |
+| 4193147145 | paulinholoko | sem fala, sem pico |
+| clip_01M8Z9END0TBSMZG2H0VPX7XPX | coringa (kick) | sem jogo, só câmera |
+| clip_01M96Y3GKA21CR0FVER3TCR386 | coringa (kick) | IRL, sem jogo |
+| clip_01M978QN6N2RM6DW42YS2C19RR | coringa (kick) | IRL, sem jogo |
+| clip_01M9AS2MY3KZD6RVD3RACHFNMW | coringa (kick) | IRL, sem jogo |
 | 3743004212 | snopey | nudez (chuveiro) do GTA VI |
 | 2814827566 | snopey | nudez do GTA VI |
 | 4083858420 | snopey | just chatting, publi/xingamentos |
