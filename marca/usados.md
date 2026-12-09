@@ -100,6 +100,7 @@
 | 2026-12-09 | corte-098 | alanzoka | 422216496 | O JASON SUBIU NO AVIÃO / E O ALAN RIU DE NERVOSO |
 | 2026-12-09 | corte-099 | alanzoka | 938585498 | “MEU CARRO NÃO LIGA!” / DISSE ELE CERCADO DE ZUMBI |
 | 2026-12-09 | corte-100 | bistecone | 353663079 | O BISTECONE SE DEU MAL / NA BRIGA DO GTA 6 |
+| 2026-12-09 | corte-101 | aspaszin | 3012326349 | O ASPAS NÃO AGUENTOU E EXPLODIU DE RIR NO VALORANT |
 
 
 ## Clipes descartados (nunca usar)
@@ -578,3 +579,9 @@
 | 2312876563 | bistecone | IRL em bar, sem jogo |
 | 1160080391 | bistecone | Just Chatting com xingamentos |
 | 2748618400 | paulinholoko | gameplay calma, sem pico |
+| 2877942357 | alanzoka | CS warmup, sem contexto, transcrição ruim (reserva) |
+| 4166815145 | piuzinho | GTA RP, ligação parada, sem pico |
+| 334931424 | piuzinho | direção calma, sem pico |
+| 1452202701 | piuzinho | GTA RP, multidão, sem pico |
+| 2007249956 | forever | menu do Minecraft, sem pico |
+| 3348400998 | forever | só tela de Discord, sem jogo |
