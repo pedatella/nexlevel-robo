@@ -101,6 +101,7 @@
 | 2026-12-09 | corte-099 | alanzoka | 938585498 | “MEU CARRO NÃO LIGA!” / DISSE ELE CERCADO DE ZUMBI |
 | 2026-12-09 | corte-100 | bistecone | 353663079 | O BISTECONE SE DEU MAL / NA BRIGA DO GTA 6 |
 | 2026-12-09 | corte-101 | aspaszin | 3012326349 | O ASPAS NÃO AGUENTOU E EXPLODIU DE RIR NO VALORANT |
+| 2026-12-09 | corte-102 | paulinholoko | 2728354381 | O CARRO DO PAULINHO / EXPLODIU NO TÚNEL DO RP |
 
 
 ## Clipes descartados (nunca usar)
@@ -585,3 +586,6 @@
 | 1452202701 | piuzinho | GTA RP, multidão, sem pico |
 | 2007249956 | forever | menu do Minecraft, sem pico |
 | 3348400998 | forever | só tela de Discord, sem jogo |
+| 2953124580@2444 | aspaszin | live: só menu de inventário, sem pico |
+| 2953124580@2691 | aspaszin | live: pré-round calmo, sem pico |
+| 4122191207 | ricfazeres | GTA VI calmo, sem pico |
