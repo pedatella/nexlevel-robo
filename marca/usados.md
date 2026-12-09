@@ -95,6 +95,7 @@
 | 2026-12-08 | corte-093 | alanzoka | 3692387135 | ELE CARREGOU UM ALIEN / E O OVNI APARECEU NO GTA 6 |
 | 2026-12-08 | corte-094 | ricfazeres | 3267306817 | ERA SÓ AJUDAR / E VIROU CENA DE CRIME |
 | 2026-12-08 | corte-095 | aspaszin | 1397123531 | ELE FEZ UM PENTAKILL / E NÃO PAROU POR AÍ |
+| 2026-12-09 | corte-096 | fragger_sandropt | 3855419397 | O 1V1 DO FORTNITE / E TERMINOU ASSIM |
 
 
 ## Clipes descartados (nunca usar)
