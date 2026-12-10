@@ -112,6 +112,7 @@
 | 2026-12-10 | corte-110 | alanzoka | 2946310368 | O ALAN CAIU NO GOLPE / DO GTA 6 |
 | 2026-12-10 | corte-111 | aspaszin | 2754111333 | ELE LIMPOU O ROUND / COM UM 4K NO VALORANT |
 | 2026-12-10 | corte-112 | fragger_sandropt | 1082379475 | ELE AGRADECEU O PRESENTE / E JÁ QUER CHORAR NA LIVE |
+| 2026-12-10 | corte-113 | aspaszin | 1469770384 | ELE ACHOU O ACE / DE CHAMBER NO VALORANT |
 
 
 ## Clipes descartados (nunca usar)
@@ -630,3 +631,5 @@
 | 630194136 | bistecone | fala ofensiva (pobre) e abertura sexual |
 | 4253820485 | yuuri22 | cassino (Blaze) |
 | 499609573 | dona | só webcam com banners de patrocinador, sem jogo |
+| 3333341134 | paulinholoko | JÁ USADO/sem jogo: reação a vídeo, sem pico |
+| 2954333884_9393 | facada | live ROB RUN: fala ofensiva (macaco), sem pico |
