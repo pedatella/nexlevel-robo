@@ -111,6 +111,7 @@
 | 2026-12-10 | corte-109 | alanzoka | 2953986392@17498 | PERDEU PRO CARA QUE / NUNCA TINHA GANHADO |
 | 2026-12-10 | corte-110 | alanzoka | 2946310368 | O ALAN CAIU NO GOLPE / DO GTA 6 |
 | 2026-12-10 | corte-111 | aspaszin | 2754111333 | ELE LIMPOU O ROUND / COM UM 4K NO VALORANT |
+| 2026-12-10 | corte-112 | fragger_sandropt | 1082379475 | ELE AGRADECEU O PRESENTE / E JÁ QUER CHORAR NA LIVE |
 
 
 ## Clipes descartados (nunca usar)
@@ -627,3 +628,5 @@
 | 3085955436 | facada | nudez/cena sexual do GTA VI |
 | 3431860154 | snopey | nudez/cena sexual do GTA VI |
 | 630194136 | bistecone | fala ofensiva (pobre) e abertura sexual |
+| 4253820485 | yuuri22 | cassino (Blaze) |
+| 499609573 | dona | só webcam com banners de patrocinador, sem jogo |
