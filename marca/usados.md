@@ -103,6 +103,7 @@
 | 2026-12-09 | corte-101 | aspaszin | 3012326349 | O ASPAS NÃO AGUENTOU E EXPLODIU DE RIR NO VALORANT |
 | 2026-12-09 | corte-102 | paulinholoko | 2728354381 | O CARRO DO PAULINHO / EXPLODIU NO TÚNEL DO RP |
 | 2026-12-09 | corte-103 | paulinholoko | 1590163213 | A TRETA NO PÁTIO DO PRESÍDIO / TERMINOU COM O PAULO DESMAIADO |
+| 2026-12-10 | corte-104 | alanzoka | 3692387135 | ALAN ENCONTROU UM / ALIENÍGENA NO GTA 6 |
 
 
 ## Clipes descartados (nunca usar)
@@ -601,3 +602,9 @@
 | 2725882945 | aspaszin | Valorant sem pico |
 | 1885883277 | paulinholoko | menus de carregamento, sem jogo |
 | 4193147145 | paulinholoko | sem fala, sem pico |
+
+| 424635996 | alanzoka | cena sexual (Mandy) é o assunto
+| 593161209 | alanzoka | cena sexual (Mandy)
+| 1671336372 | alanzoka | conteúdo sexual na fala/cena
+| 3386380709 | yuuri22 | Virtual Casino (cassino)
+| 958461158 | yuuri22 | Virtual Casino (cassino)
