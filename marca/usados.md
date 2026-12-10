@@ -105,6 +105,7 @@
 | 2026-12-09 | corte-103 | paulinholoko | 1590163213 | A TRETA NO PÁTIO DO PRESÍDIO / TERMINOU COM O PAULO DESMAIADO |
 | 2026-12-10 | corte-104 | alanzoka | 3692387135 | ALAN ENCONTROU UM / ALIENÍGENA NO GTA 6 |
 | 2026-12-10 | corte-105 | coringa (kick) | clip_01M978QN6N2RM6DW42YS2C19RR | O BRABOX APRENDENDO / SUMO NO JAPÃO |
+| 2026-12-10 | corte-106 | paulinholoko | 1333767285 | PAULINHO SUBIU NA PAREDE / DE GTR NO GTA RP |
 
 
 ## Clipes descartados (nunca usar)
