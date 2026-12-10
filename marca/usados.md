@@ -106,6 +106,7 @@
 | 2026-12-10 | corte-104 | alanzoka | 3692387135 | ALAN ENCONTROU UM / ALIENÍGENA NO GTA 6 |
 | 2026-12-10 | corte-105 | coringa (kick) | clip_01M978QN6N2RM6DW42YS2C19RR | O BRABOX APRENDENDO / SUMO NO JAPÃO |
 | 2026-12-10 | corte-106 | paulinholoko | 1333767285 | PAULINHO SUBIU NA PAREDE / DE GTR NO GTA RP |
+| 2026-12-10 | corte-107 | aspaszin | 4051206159 | ELE NÃO VAI ACERTAR / E ENTÃO VEIO O ACE |
 
 
 ## Clipes descartados (nunca usar)
@@ -604,6 +605,8 @@
 | 2725882945 | aspaszin | Valorant sem pico |
 | 1885883277 | paulinholoko | menus de carregamento, sem jogo |
 | 4193147145 | paulinholoko | sem fala, sem pico |
+| 2342321126 | forever | só conversa, sem jogo |
+| clip_01M9F3FWCFBH7Q617C65DWFFH1 | coringa (kick) | IRL no Japão, sem jogo |
 
 | 424635996 | alanzoka | cena sexual (Mandy) é o assunto
 | 593161209 | alanzoka | cena sexual (Mandy)
