@@ -107,6 +107,7 @@
 | 2026-12-10 | corte-105 | coringa (kick) | clip_01M978QN6N2RM6DW42YS2C19RR | O BRABOX APRENDENDO / SUMO NO JAPÃO |
 | 2026-12-10 | corte-106 | paulinholoko | 1333767285 | PAULINHO SUBIU NA PAREDE / DE GTR NO GTA RP |
 | 2026-12-10 | corte-107 | aspaszin | 4051206159 | ELE NÃO VAI ACERTAR / E ENTÃO VEIO O ACE |
+| 2026-12-10 | corte-108 | alanzoka | 2217452721 | O ALAN LIMPOU O DINO / E ELE FEZ COCÔ NA HORA |
 
 
 ## Clipes descartados (nunca usar)
@@ -614,3 +615,6 @@
 | 3386380709 | yuuri22 | Virtual Casino (cassino)
 | 958461158 | yuuri22 | Virtual Casino (cassino) |
 | clip_01M97D2DW35RZVXVVQ3XBDHV8Y | coringa (kick) | treta/fofoca de streamers, fala sem sentido |
+| 4252953342 | paulinholoko | GTA VI sem fala, sem pico |
+| 3288955987 | bistecone | fala de nudez (GTA), sem pico |
+| 3386380709 | yuuri22 | cassino virtual |
