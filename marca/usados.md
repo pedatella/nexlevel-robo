@@ -108,6 +108,7 @@
 | 2026-12-10 | corte-106 | paulinholoko | 1333767285 | PAULINHO SUBIU NA PAREDE / DE GTR NO GTA RP |
 | 2026-12-10 | corte-107 | aspaszin | 4051206159 | ELE NÃO VAI ACERTAR / E ENTÃO VEIO O ACE |
 | 2026-12-10 | corte-108 | alanzoka | 2217452721 | O ALAN LIMPOU O DINO / E ELE FEZ COCÔ NA HORA |
+| 2026-12-10 | corte-109 | alanzoka | 2953986392@17498 | PERDEU PRO CARA QUE / NUNCA TINHA GANHADO |
 
 
 ## Clipes descartados (nunca usar)
@@ -618,3 +619,6 @@
 | 4252953342 | paulinholoko | GTA VI sem fala, sem pico |
 | 3288955987 | bistecone | fala de nudez (GTA), sem pico |
 | 3386380709 | yuuri22 | cassino virtual |
+| 2953986392@19752 | alanzoka | live: só menu do Rocket League, sem pico |
+| 3333341134 | paulinholoko | conversa/redes, sem jogo |
+| 761562078 | paulinholoko | menus Black Russia, sem pico |
