@@ -109,6 +109,7 @@
 | 2026-12-10 | corte-107 | aspaszin | 4051206159 | ELE NÃO VAI ACERTAR / E ENTÃO VEIO O ACE |
 | 2026-12-10 | corte-108 | alanzoka | 2217452721 | O ALAN LIMPOU O DINO / E ELE FEZ COCÔ NA HORA |
 | 2026-12-10 | corte-109 | alanzoka | 2953986392@17498 | PERDEU PRO CARA QUE / NUNCA TINHA GANHADO |
+| 2026-12-10 | corte-110 | alanzoka | 2946310368 | O ALAN CAIU NO GOLPE / DO GTA 6 |
 
 
 ## Clipes descartados (nunca usar)
@@ -622,3 +623,6 @@
 | 2953986392@19752 | alanzoka | live: só menu do Rocket League, sem pico |
 | 3333341134 | paulinholoko | conversa/redes, sem jogo |
 | 761562078 | paulinholoko | menus Black Russia, sem pico |
+| 3085955436 | facada | nudez/cena sexual do GTA VI |
+| 3431860154 | snopey | nudez/cena sexual do GTA VI |
+| 630194136 | bistecone | fala ofensiva (pobre) e abertura sexual |
