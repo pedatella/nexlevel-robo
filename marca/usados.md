@@ -104,6 +104,7 @@
 | 2026-12-09 | corte-102 | paulinholoko | 2728354381 | O CARRO DO PAULINHO / EXPLODIU NO TÚNEL DO RP |
 | 2026-12-09 | corte-103 | paulinholoko | 1590163213 | A TRETA NO PÁTIO DO PRESÍDIO / TERMINOU COM O PAULO DESMAIADO |
 | 2026-12-10 | corte-104 | alanzoka | 3692387135 | ALAN ENCONTROU UM / ALIENÍGENA NO GTA 6 |
+| 2026-12-10 | corte-105 | coringa (kick) | clip_01M978QN6N2RM6DW42YS2C19RR | O BRABOX APRENDENDO / SUMO NO JAPÃO |
 
 
 ## Clipes descartados (nunca usar)
@@ -607,4 +608,5 @@
 | 593161209 | alanzoka | cena sexual (Mandy)
 | 1671336372 | alanzoka | conteúdo sexual na fala/cena
 | 3386380709 | yuuri22 | Virtual Casino (cassino)
-| 958461158 | yuuri22 | Virtual Casino (cassino)
+| 958461158 | yuuri22 | Virtual Casino (cassino) |
+| clip_01M97D2DW35RZVXVVQ3XBDHV8Y | coringa (kick) | treta/fofoca de streamers, fala sem sentido |
