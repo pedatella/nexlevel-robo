@@ -110,6 +110,7 @@
 | 2026-12-10 | corte-108 | alanzoka | 2217452721 | O ALAN LIMPOU O DINO / E ELE FEZ COCÔ NA HORA |
 | 2026-12-10 | corte-109 | alanzoka | 2953986392@17498 | PERDEU PRO CARA QUE / NUNCA TINHA GANHADO |
 | 2026-12-10 | corte-110 | alanzoka | 2946310368 | O ALAN CAIU NO GOLPE / DO GTA 6 |
+| 2026-12-10 | corte-111 | aspaszin | 2754111333 | ELE LIMPOU O ROUND / COM UM 4K NO VALORANT |
 
 
 ## Clipes descartados (nunca usar)
