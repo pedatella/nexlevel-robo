@@ -120,6 +120,7 @@
 | 2026-12-11 | corte-118 | aspaszin | 3134485132 | O ASPAS NÃO ACEITA / A CRÍTICA DO DASH |
 | 2026-12-11 | corte-119 | aspaszin | 3728619540 | O ASPAS PERDEU O ROUND / E NÃO SEGUROU A RISADA |
 | 2026-12-11 | corte-120 | aspaszin | 2238370697 | O ASPAS FEZ UM 1V3 / E SAIU SORRINDO |
+| 2026-12-11 | corte-121 | alanzoka | 1522666606 | O CONTROLE DO ALAN QUEBROU / NO ROCKET LEAGUE |
 
 
 ## Clipes descartados (nunca usar)
@@ -657,3 +658,4 @@
 | 266116464 | dona | conversa, sem jogo |
 | 3029712091 | fragger_sandropt | Fortnite sem fala, sem pico |
 | 3313885576 | fragger_sandropt | lobby parado |
+| 2417229049 | alanzoka | The Game Awards, sem jogo |
