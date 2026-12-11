@@ -118,6 +118,7 @@
 | 2026-12-11 | corte-116 | paulinholoko | 485872708 | FUGIU DOS BANDIDOS NO RP / E O CARRO CAIU NO MAR |
 | 2026-12-11 | corte-117 | coringa (kick) | clip_01M9F3H15ZRVF1PYJ0T02J363Q | CORINGA DISPUTA UM CARRO / NO LEILÃO DO JAPÃO |
 | 2026-12-11 | corte-118 | aspaszin | 3134485132 | O ASPAS NÃO ACEITA / A CRÍTICA DO DASH |
+| 2026-12-11 | corte-119 | aspaszin | 3728619540 | O ASPAS PERDEU O ROUND / E NÃO SEGUROU A RISADA |
 
 
 ## Clipes descartados (nunca usar)
@@ -645,3 +646,13 @@
 | 2877850557 | ricfazeres | cutscene GTA VI sem pico |
 | 853876772 | bistecone | escuro, sem pico (cachorro) |
 | 2933002412 | bistecone | reação a vídeo, sem jogo |
+| 1671336372 | alanzoka | cena sexual (bronzeador) do GTA VI |
+| 2946652592 | alanzoka | Arkheron só menus, sem pico |
+| 3030362417 | alanzoka | Just Chatting |
+| 707859845 | alanzoka | cena sexual/fetiche do GTA VI |
+| 1377324475 | alanzoka | nudez/biquíni do GTA VI |
+| 676334996 | alanzoka | skins sexualizadas, sem pico |
+| 182686918 | dona | cassino, conversa |
+| 266116464 | dona | conversa, sem jogo |
+| 3029712091 | fragger_sandropt | Fortnite sem fala, sem pico |
+| 3313885576 | fragger_sandropt | lobby parado |
