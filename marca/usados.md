@@ -113,6 +113,7 @@
 | 2026-12-10 | corte-111 | aspaszin | 2754111333 | ELE LIMPOU O ROUND / COM UM 4K NO VALORANT |
 | 2026-12-10 | corte-112 | fragger_sandropt | 1082379475 | ELE AGRADECEU O PRESENTE / E JÁ QUER CHORAR NA LIVE |
 | 2026-12-10 | corte-113 | aspaszin | 1469770384 | ELE ACHOU O ACE / DE CHAMBER NO VALORANT |
+| 2026-12-11 | corte-114 | fragger_sandropt | 655049223 | A CORRERIA DESESPERADA / NO FORTNITE |
 
 
 ## Clipes descartados (nunca usar)
@@ -633,3 +634,10 @@
 | 499609573 | dona | só webcam com banners de patrocinador, sem jogo |
 | 3333341134 | paulinholoko | JÁ USADO/sem jogo: reação a vídeo, sem pico |
 | 2954333884_9393 | facada | live ROB RUN: fala ofensiva (macaco), sem pico |
+| 2946652592 | alanzoka | menu do Arkheron, sem jogo |
+| clip_01M9D76R19VVVEGB75B9MTS61J | coringa (kick) | IRL, sem jogo |
+| clip_01M9F4CD6CEN0WTJYXK497RX7G | coringa (kick) | IRL, sem jogo |
+| 2342321126 | forever | conversa, sem jogo |
+| 2877850557 | ricfazeres | cutscene GTA VI sem pico |
+| 853876772 | bistecone | escuro, sem pico (cachorro) |
+| 2933002412 | bistecone | reação a vídeo, sem jogo |
