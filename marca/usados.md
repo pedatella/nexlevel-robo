@@ -119,6 +119,7 @@
 | 2026-12-11 | corte-117 | coringa (kick) | clip_01M9F3H15ZRVF1PYJ0T02J363Q | CORINGA DISPUTA UM CARRO / NO LEILÃO DO JAPÃO |
 | 2026-12-11 | corte-118 | aspaszin | 3134485132 | O ASPAS NÃO ACEITA / A CRÍTICA DO DASH |
 | 2026-12-11 | corte-119 | aspaszin | 3728619540 | O ASPAS PERDEU O ROUND / E NÃO SEGUROU A RISADA |
+| 2026-12-11 | corte-120 | aspaszin | 2238370697 | O ASPAS FEZ UM 1V3 / E SAIU SORRINDO |
 
 
 ## Clipes descartados (nunca usar)
