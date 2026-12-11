@@ -114,6 +114,7 @@
 | 2026-12-10 | corte-112 | fragger_sandropt | 1082379475 | ELE AGRADECEU O PRESENTE / E JÁ QUER CHORAR NA LIVE |
 | 2026-12-10 | corte-113 | aspaszin | 1469770384 | ELE ACHOU O ACE / DE CHAMBER NO VALORANT |
 | 2026-12-11 | corte-114 | fragger_sandropt | 655049223 | A CORRERIA DESESPERADA / NO FORTNITE |
+| 2026-12-11 | corte-115 | coringa (kick) | clip_01M9CTV9RAZWCY2ECZGGTDB0T8 | A CAÇADA PELO R34 / NO JAPÃO DEU RISADA |
 
 
 ## Clipes descartados (nunca usar)
