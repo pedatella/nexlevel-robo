@@ -129,6 +129,7 @@
 | 2026-12-12 | corte-127 | coringa (kick) | clip_01M9FVJD3FCT0W7VDEB85538ZQ | LEVOU UM TAPA NA CARA / NO BAR DO JAPÃO |
 | 2026-12-12 | corte-128 | aspaszin | 3398539486 | O ASPAS SE DIVERTIU / NESSA RODADA DO VALORANT |
 | 2026-12-12 | corte-129 | ricfazeres | 1123939732 | O CARRO DO RIC VOOU / DA PONTE NO GTA 6 |
+| 2026-12-12 | corte-130 | fragger_sandropt | 2956063339@5525 | O SANDRO NÃO PARA / NOS TELHADOS DO FORTNITE |
 
 
 ## Clipes descartados (nunca usar)
@@ -698,3 +699,8 @@
 | 3152625606 | snopey | nudez GTA VI |
 | 3431860154 | ricfazeres | nudez/cena sexual GTA VI |
 | 1511356934 | ricfazeres | nudez GTA VI |
+| 3221314942 | yuuri22 | EA FC 25, só menu, sem pico |
+| 2391971253 | yuuri22 | Virtual Casino (cassino) |
+| 2956063339@1778 | fragger_sandropt | Fortnite calmo, sem fala, sem pico |
+| 2956063339@5774 | fragger_sandropt | lobby e menus, sem pico |
+| 2956063339@3032 | fragger_sandropt | conversa e agradecimentos, sem jogo |
