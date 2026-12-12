@@ -128,6 +128,7 @@
 | 2026-12-12 | corte-126 | bistecone | 45373671 | O BISTECONE SURTOU / COM O EDITOR NA LIVE |
 | 2026-12-12 | corte-127 | coringa (kick) | clip_01M9FVJD3FCT0W7VDEB85538ZQ | LEVOU UM TAPA NA CARA / NO BAR DO JAPÃO |
 | 2026-12-12 | corte-128 | aspaszin | 3398539486 | O ASPAS SE DIVERTIU / NESSA RODADA DO VALORANT |
+| 2026-12-12 | corte-129 | ricfazeres | 1123939732 | O CARRO DO RIC VOOU / DA PONTE NO GTA 6 |
 
 
 ## Clipes descartados (nunca usar)
