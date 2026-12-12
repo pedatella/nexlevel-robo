@@ -123,6 +123,7 @@
 | 2026-12-11 | corte-121 | alanzoka | 1522666606 | O CONTROLE DO ALAN QUEBROU / NO ROCKET LEAGUE |
 | 2026-12-12 | corte-122 | coringa (kick) | clip_01M9F3FWCFBH7Q617C65DWFFH1 | A DISPUTA NO LEILÃO / TERMINOU EM ABRAÇO |
 | 2026-12-12 | corte-123 | paulinholoko | 2955991384@5737 | O HULK CAIU NO 43 / E O PAULINHO SURTOU |
+| 2026-12-12 | corte-124 | aspaszin | 3269678463 | ELE ESTAVA PERDENDO 1 A 5 / E FEZ O ACE NO VALORANT |
 
 
 ## Clipes descartados (nunca usar)
@@ -198,6 +199,13 @@
 | 662230674 | kosky | publi/animação, sem jogo |
 | 1839382586 | yuuri22 | conversa, fundo de cassino |
 | 3321181877 | yuuri22 | conversa, fundo de cassino |
+| 853876772 | bistecone | gameplay calma, legenda queimada, sem pico |
+| 2677257575 | forever | doação e leitura, sem pico |
+| clip_01M9D76R19VVVEGB75B9MTS61J | coringa (kick) | IRL no carro, sem jogo |
+| clip_01M9FVXVFXR3GP7SDRK2NF6AGZ | coringa (kick) | IRL em bar, sem jogo, cenas sugestivas |
+| 2955821652@20245 | alanzoka | live: menu de pausa, sem ação |
+| 2955821652@20639 | alanzoka | live: menu de pausa, sem ação |
+| 2955821652@21522 | alanzoka | live: tela escura e parada, sem pico |
 | 2668782993 | facada | cena sexual (set de filmagem) do GTA VI |
 | 1095133582 | facada | cena sexual (clube) do GTA VI |
 | 1022463188 | snopey | legenda queimada na imagem, sem pico |
