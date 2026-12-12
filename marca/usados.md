@@ -122,6 +122,7 @@
 | 2026-12-11 | corte-120 | aspaszin | 2238370697 | O ASPAS FEZ UM 1V3 / E SAIU SORRINDO |
 | 2026-12-11 | corte-121 | alanzoka | 1522666606 | O CONTROLE DO ALAN QUEBROU / NO ROCKET LEAGUE |
 | 2026-12-12 | corte-122 | coringa (kick) | clip_01M9F3FWCFBH7Q617C65DWFFH1 | A DISPUTA NO LEILÃO / TERMINOU EM ABRAÇO |
+| 2026-12-12 | corte-123 | paulinholoko | 2955991384@5737 | O HULK CAIU NO 43 / E O PAULINHO SURTOU |
 
 
 ## Clipes descartados (nunca usar)
@@ -660,3 +661,6 @@
 | 3029712091 | fragger_sandropt | Fortnite sem fala, sem pico |
 | 3313885576 | fragger_sandropt | lobby parado |
 | 2417229049 | alanzoka | The Game Awards, sem jogo |
+| 2955991384@6522 | paulinholoko | Marvel Rivals, basquete arcade sem fala, sem pico |
+| 2955991384@5987 | paulinholoko | Marvel Rivals, pinball quase sem fala, sem pico |
+| 707859845 | alanzoka | cena sexual/fetiche do GTA VI |
