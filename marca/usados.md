@@ -121,6 +121,7 @@
 | 2026-12-11 | corte-119 | aspaszin | 3728619540 | O ASPAS PERDEU O ROUND / E NÃO SEGUROU A RISADA |
 | 2026-12-11 | corte-120 | aspaszin | 2238370697 | O ASPAS FEZ UM 1V3 / E SAIU SORRINDO |
 | 2026-12-11 | corte-121 | alanzoka | 1522666606 | O CONTROLE DO ALAN QUEBROU / NO ROCKET LEAGUE |
+| 2026-12-12 | corte-122 | coringa (kick) | clip_01M9F3FWCFBH7Q617C65DWFFH1 | A DISPUTA NO LEILÃO / TERMINOU EM ABRAÇO |
 
 
 ## Clipes descartados (nunca usar)
