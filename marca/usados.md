@@ -126,6 +126,7 @@
 | 2026-12-12 | corte-124 | aspaszin | 3269678463 | ELE ESTAVA PERDENDO 1 A 5 / E FEZ O ACE NO VALORANT |
 | 2026-12-12 | corte-125 | aspaszin | 1394322897 | O ASPAS FECHOU O CLUTCH / COM A FACA NA MÃO |
 | 2026-12-12 | corte-126 | bistecone | 45373671 | O BISTECONE SURTOU / COM O EDITOR NA LIVE |
+| 2026-12-12 | corte-127 | coringa (kick) | clip_01M9FVJD3FCT0W7VDEB85538ZQ | LEVOU UM TAPA NA CARA / NO BAR DO JAPÃO |
 
 
 ## Clipes descartados (nunca usar)
