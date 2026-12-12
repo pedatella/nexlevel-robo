@@ -125,6 +125,7 @@
 | 2026-12-12 | corte-123 | paulinholoko | 2955991384@5737 | O HULK CAIU NO 43 / E O PAULINHO SURTOU |
 | 2026-12-12 | corte-124 | aspaszin | 3269678463 | ELE ESTAVA PERDENDO 1 A 5 / E FEZ O ACE NO VALORANT |
 | 2026-12-12 | corte-125 | aspaszin | 1394322897 | O ASPAS FECHOU O CLUTCH / COM A FACA NA MÃO |
+| 2026-12-12 | corte-126 | bistecone | 45373671 | O BISTECONE SURTOU / COM O EDITOR NA LIVE |
 
 
 ## Clipes descartados (nunca usar)
@@ -673,3 +674,18 @@
 | 2955991384@6522 | paulinholoko | Marvel Rivals, basquete arcade sem fala, sem pico |
 | 2955991384@5987 | paulinholoko | Marvel Rivals, pinball quase sem fala, sem pico |
 | 707859845 | alanzoka | cena sexual/fetiche do GTA VI |
+| 707859845 | alanzoka | cena sexual/fetiche do GTA VI |
+| 853876772 | bistecone | chute em cachorro no jogo, escuro, sem pico |
+| 2824759663 | facada | desktop/navegador, sem jogo |
+| 2933002412 | bistecone | just chatting, sem jogo |
+| 3844901488 | paulinholoko | fotos com personagens seminus, sem pico |
+| clip_01M9FVXVFXR3GP7SDRK2NF6AGZ | coringa (kick) | IRL com nudez, sem jogo |
+| clip_01M9D76R19VVVEGB75B9MTS61J | coringa (kick) | IRL dirigindo, sem jogo/pico |
+| 958461158 | yuuri22 | conversa, sem jogo |
+| 1885883277 | paulinholoko | menus, sem pico |
+| 2068146283 | alanzoka | evento promocional Fallout, sem jogo |
+| 2417229049 | alanzoka | The Game Awards, fala política |
+| 3379662996 | alanzoka | The Game Awards, sem jogo |
+| 708688218 | alanzoka | The Game Awards, sem jogo |
+| 108615060 | alanzoka | conversa em inglês, sem pico |
+| 619876567 | bistecone | briga de rua do GTA VI sem fala/transcrição, reserva |
