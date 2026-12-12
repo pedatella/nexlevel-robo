@@ -127,6 +127,7 @@
 | 2026-12-12 | corte-125 | aspaszin | 1394322897 | O ASPAS FECHOU O CLUTCH / COM A FACA NA MÃO |
 | 2026-12-12 | corte-126 | bistecone | 45373671 | O BISTECONE SURTOU / COM O EDITOR NA LIVE |
 | 2026-12-12 | corte-127 | coringa (kick) | clip_01M9FVJD3FCT0W7VDEB85538ZQ | LEVOU UM TAPA NA CARA / NO BAR DO JAPÃO |
+| 2026-12-12 | corte-128 | aspaszin | 3398539486 | O ASPAS SE DIVERTIU / NESSA RODADA DO VALORANT |
 
 
 ## Clipes descartados (nunca usar)
@@ -690,3 +691,9 @@
 | 708688218 | alanzoka | The Game Awards, sem jogo |
 | 108615060 | alanzoka | conversa em inglês, sem pico |
 | 619876567 | bistecone | briga de rua do GTA VI sem fala/transcrição, reserva |
+| 424635996 | alanzoka | GTA VI cena sexual (assunto do clipe) |
+| 593161209 | alanzoka | GTA VI cena sexual/Mandy |
+| 2706557299 | snopey | violência/sangue do GTA VI |
+| 3152625606 | snopey | nudez GTA VI |
+| 3431860154 | ricfazeres | nudez/cena sexual GTA VI |
+| 1511356934 | ricfazeres | nudez GTA VI |
