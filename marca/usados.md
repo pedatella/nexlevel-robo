@@ -124,6 +124,7 @@
 | 2026-12-12 | corte-122 | coringa (kick) | clip_01M9F3FWCFBH7Q617C65DWFFH1 | A DISPUTA NO LEILÃO / TERMINOU EM ABRAÇO |
 | 2026-12-12 | corte-123 | paulinholoko | 2955991384@5737 | O HULK CAIU NO 43 / E O PAULINHO SURTOU |
 | 2026-12-12 | corte-124 | aspaszin | 3269678463 | ELE ESTAVA PERDENDO 1 A 5 / E FEZ O ACE NO VALORANT |
+| 2026-12-12 | corte-125 | aspaszin | 1394322897 | O ASPAS FECHOU O CLUTCH / COM A FACA NA MÃO |
 
 
 ## Clipes descartados (nunca usar)
