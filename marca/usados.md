@@ -137,6 +137,7 @@
 | 2026-12-13 | corte-135 | fragger_sandropt | 2955781166@4793 | O SANDRO FOI ELIMINADO / E COLOCOU A MÃO NA CABEÇA |
 | 2026-12-13 | corte-136 | alanzoka | 2954384955 | A FESTA DO BACKROOMS / ACABOU COM UM RATO |
 | 2026-12-13 | corte-137 | ricfazeres | 3702078375 | ERA SÓ UM PASSEIO / E VIROU BATIDA NO GTA 6 |
+| 2026-12-13 | corte-138 | alanzoka | 1566808969 | GOL NA PRORROGAÇÃO / E O ALAN VIROU CAMPEÃO |
 
 
 ## Clipes descartados (nunca usar)
