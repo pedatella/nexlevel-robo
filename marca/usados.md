@@ -135,6 +135,7 @@
 | 2026-12-13 | corte-133 | aspaszin | 1653046611 | ASPAS NO SUFOCO / ATÉ O FIM DO ROUND |
 | 2026-12-13 | corte-134 | fragger_sandropt | 3496421063 | TENTARAM LISTAR OS OCEANOS / E O QUIZ VIROU CAOS |
 | 2026-12-13 | corte-135 | fragger_sandropt | 2955781166@4793 | O SANDRO FOI ELIMINADO / E COLOCOU A MÃO NA CABEÇA |
+| 2026-12-13 | corte-136 | alanzoka | 2954384955 | A FESTA DO BACKROOMS / ACABOU COM UM RATO |
 
 
 ## Clipes descartados (nunca usar)
@@ -727,3 +728,8 @@
 | clip_01M9JDZM7QYMDVYK8QD8TQ543B | coringa (kick) | IRL no Japão, sem jogo e sem pico |
 | 782915640 | yuuri22 | cassino (Virtual Casino) |
 | 660997751 | snopey | just chatting, sem jogo |
+| 1114574831 | yuuri22 | just chatting, legenda queimada, sem jogo |
+| 1489672791 | yuuri22 | just chatting, fala sexual |
+| 1018748400 | paulinholoko | propaganda de cassino (Stake) na tela |
+| 977508315 | alanzoka | créditos de jogo, cena sugestiva, sem pico |
+| 3718639297 | alanzoka | Only Up, sem pico |
