@@ -132,6 +132,7 @@
 | 2026-12-12 | corte-130 | fragger_sandropt | 2956063339@5525 | O SANDRO NÃO PARA / NOS TELHADOS DO FORTNITE |
 | 2026-12-13 | corte-131 | paulinholoko | 3451703010 | MOLOTOV NO CASAMENTO / E O PAULINHO SURTOU |
 | 2026-12-13 | corte-132 | coringa (kick) | clip_01M9FWX721S95T4RJ9PT1C599Z | STRONG! VERY STRONG! / O CORINGA NO BAR DO JAPÃO |
+| 2026-12-13 | corte-133 | aspaszin | 1653046611 | ASPAS NO SUFOCO / ATÉ O FIM DO ROUND |
 
 
 ## Clipes descartados (nunca usar)
