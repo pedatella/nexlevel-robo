@@ -139,6 +139,7 @@
 | 2026-12-13 | corte-137 | ricfazeres | 3702078375 | ERA SÓ UM PASSEIO / E VIROU BATIDA NO GTA 6 |
 | 2026-12-13 | corte-138 | alanzoka | 1566808969 | GOL NA PRORROGAÇÃO / E O ALAN VIROU CAMPEÃO |
 | 2026-12-13 | corte-139 | forever | 2057418743 | SERÁ QUE O XIXI DELE / ABRIU UM PORTAL? |
+| 2026-12-13 | corte-140 | forever | 1875826926 | O FOREVER RESOLVEU / O MISTÉRIO NA LIVE |
 
 
 ## Clipes descartados (nunca usar)
