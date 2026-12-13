@@ -134,6 +134,7 @@
 | 2026-12-13 | corte-132 | coringa (kick) | clip_01M9FWX721S95T4RJ9PT1C599Z | STRONG! VERY STRONG! / O CORINGA NO BAR DO JAPÃO |
 | 2026-12-13 | corte-133 | aspaszin | 1653046611 | ASPAS NO SUFOCO / ATÉ O FIM DO ROUND |
 | 2026-12-13 | corte-134 | fragger_sandropt | 3496421063 | TENTARAM LISTAR OS OCEANOS / E O QUIZ VIROU CAOS |
+| 2026-12-13 | corte-135 | fragger_sandropt | 2955781166@4793 | O SANDRO FOI ELIMINADO / E COLOCOU A MÃO NA CABEÇA |
 
 
 ## Clipes descartados (nunca usar)
@@ -724,3 +725,5 @@
 | 1408323225 | fragger_sandropt | menus de Fortnite, sem pico |
 | 1394809586 | facada | GTA RP com palavrão, sem pico |
 | clip_01M9JDZM7QYMDVYK8QD8TQ543B | coringa (kick) | IRL no Japão, sem jogo e sem pico |
+| 782915640 | yuuri22 | cassino (Virtual Casino) |
+| 660997751 | snopey | just chatting, sem jogo |
