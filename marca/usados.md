@@ -130,6 +130,7 @@
 | 2026-12-12 | corte-128 | aspaszin | 3398539486 | O ASPAS SE DIVERTIU / NESSA RODADA DO VALORANT |
 | 2026-12-12 | corte-129 | ricfazeres | 1123939732 | O CARRO DO RIC VOOU / DA PONTE NO GTA 6 |
 | 2026-12-12 | corte-130 | fragger_sandropt | 2956063339@5525 | O SANDRO NÃO PARA / NOS TELHADOS DO FORTNITE |
+| 2026-12-13 | corte-131 | paulinholoko | 3451703010 | MOLOTOV NO CASAMENTO / E O PAULINHO SURTOU |
 
 
 ## Clipes descartados (nunca usar)
@@ -704,3 +705,8 @@
 | 2956063339@1778 | fragger_sandropt | Fortnite calmo, sem fala, sem pico |
 | 2956063339@5774 | fragger_sandropt | lobby e menus, sem pico |
 | 2956063339@3032 | fragger_sandropt | conversa e agradecimentos, sem jogo |
+| 2007127920 | alanzoka | Storebound coop caótico, sem pico claro |
+| 719516252 | alanzoka | evento Monster Hunter Wilds, sem jogo |
+| 1670681845 | alanzoka | Just Chatting |
+| 3600770174 | alanzoka | Just Chatting |
+| 2612242790 | paulinholoko | reserva: risada forte, causa pouco clara |
