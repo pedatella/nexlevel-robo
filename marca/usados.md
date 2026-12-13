@@ -133,6 +133,7 @@
 | 2026-12-13 | corte-131 | paulinholoko | 3451703010 | MOLOTOV NO CASAMENTO / E O PAULINHO SURTOU |
 | 2026-12-13 | corte-132 | coringa (kick) | clip_01M9FWX721S95T4RJ9PT1C599Z | STRONG! VERY STRONG! / O CORINGA NO BAR DO JAPÃO |
 | 2026-12-13 | corte-133 | aspaszin | 1653046611 | ASPAS NO SUFOCO / ATÉ O FIM DO ROUND |
+| 2026-12-13 | corte-134 | fragger_sandropt | 3496421063 | TENTARAM LISTAR OS OCEANOS / E O QUIZ VIROU CAOS |
 
 
 ## Clipes descartados (nunca usar)
@@ -718,3 +719,8 @@
 | 1078615361 | snopey | nudez GTA VI (Mandy) |
 | 298592427 | forever | narração sem jogo, fraco |
 | clip_01M9J4WXAYPRHS58H546WBFSJR | coringa (kick) | IRL carros, sem pico |
+| 3878289884 | dona | conversa, sem jogo |
+| 1934327177 | fragger_sandropt | conversa em família, sem jogo |
+| 1408323225 | fragger_sandropt | menus de Fortnite, sem pico |
+| 1394809586 | facada | GTA RP com palavrão, sem pico |
+| clip_01M9JDZM7QYMDVYK8QD8TQ543B | coringa (kick) | IRL no Japão, sem jogo e sem pico |
