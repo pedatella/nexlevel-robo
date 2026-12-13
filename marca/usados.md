@@ -136,6 +136,7 @@
 | 2026-12-13 | corte-134 | fragger_sandropt | 3496421063 | TENTARAM LISTAR OS OCEANOS / E O QUIZ VIROU CAOS |
 | 2026-12-13 | corte-135 | fragger_sandropt | 2955781166@4793 | O SANDRO FOI ELIMINADO / E COLOCOU A MÃO NA CABEÇA |
 | 2026-12-13 | corte-136 | alanzoka | 2954384955 | A FESTA DO BACKROOMS / ACABOU COM UM RATO |
+| 2026-12-13 | corte-137 | ricfazeres | 3702078375 | ERA SÓ UM PASSEIO / E VIROU BATIDA NO GTA 6 |
 
 
 ## Clipes descartados (nunca usar)
@@ -733,3 +734,7 @@
 | 1018748400 | paulinholoko | propaganda de cassino (Stake) na tela |
 | 977508315 | alanzoka | créditos de jogo, cena sugestiva, sem pico |
 | 3718639297 | alanzoka | Only Up, sem pico |
+| 3368143230 | aspaszin | Valorant só gameplay, sem reação |
+| 2403217258 | aspaszin | Valorant só gameplay, sem câmera |
+| clip_01M9JAE3AZH8M8799DB85MBG3C | coringa (kick) | IRL corrida de rua, sem pico, fala imprópria |
+| 1918398394 | kosky | IRL batida de carro real |
