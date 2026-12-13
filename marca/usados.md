@@ -131,6 +131,7 @@
 | 2026-12-12 | corte-129 | ricfazeres | 1123939732 | O CARRO DO RIC VOOU / DA PONTE NO GTA 6 |
 | 2026-12-12 | corte-130 | fragger_sandropt | 2956063339@5525 | O SANDRO NÃO PARA / NOS TELHADOS DO FORTNITE |
 | 2026-12-13 | corte-131 | paulinholoko | 3451703010 | MOLOTOV NO CASAMENTO / E O PAULINHO SURTOU |
+| 2026-12-13 | corte-132 | coringa (kick) | clip_01M9FWX721S95T4RJ9PT1C599Z | STRONG! VERY STRONG! / O CORINGA NO BAR DO JAPÃO |
 
 
 ## Clipes descartados (nunca usar)
@@ -710,3 +711,9 @@
 | 1670681845 | alanzoka | Just Chatting |
 | 3600770174 | alanzoka | Just Chatting |
 | 2612242790 | paulinholoko | reserva: risada forte, causa pouco clara |
+| 1946102420 | aspaszin | Valorant sem fala, sem pico |
+| 4242698395 | aspaszin | Valorant sem pico |
+| 604979559 | snopey | fala sexual, GTA VI |
+| 1078615361 | snopey | nudez GTA VI (Mandy) |
+| 298592427 | forever | narração sem jogo, fraco |
+| clip_01M9J4WXAYPRHS58H546WBFSJR | coringa (kick) | IRL carros, sem pico |
