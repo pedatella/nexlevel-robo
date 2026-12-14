@@ -144,6 +144,7 @@
 | 2026-12-14 | corte-142 | fragger_sandropt | 1269912449 | O FRAGGER NO MEIO DA GUERRA DE BUILD |
 | 2026-12-14 | corte-143 | alanzoka | 43698123 | O ALAN JUROU QUE / QUEBROU O CONTROLE |
 | 2026-12-14 | corte-144 | forever | 4192157976 | O PLANO DO FOREVER / “FUNCIONOU! É VERDADE” |
+| 2026-12-14 | corte-145 | alanzoka | 3576858024 | “NÃO ERA PARA OLHAR” / O ALAN NO OUTLAST |
 
 
 ## Clipes descartados (nunca usar)
