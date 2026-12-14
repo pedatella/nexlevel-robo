@@ -143,6 +143,7 @@
 | 2026-12-14 | corte-141 | bistecone | 853876772 | DEU UM CHUTE NO CACHORRO / E A POLÍCIA FOI ATRÁS DELE |
 | 2026-12-14 | corte-142 | fragger_sandropt | 1269912449 | O FRAGGER NO MEIO DA GUERRA DE BUILD |
 | 2026-12-14 | corte-143 | alanzoka | 43698123 | O ALAN JUROU QUE / QUEBROU O CONTROLE |
+| 2026-12-14 | corte-144 | forever | 4192157976 | O PLANO DO FOREVER / “FUNCIONOU! É VERDADE” |
 
 
 ## Clipes descartados (nunca usar)
@@ -753,3 +754,5 @@
 | 4067101841 | facada | just chatting, fala de outro streamer (fofoca)|
 | 2946310368 | alanzoka | GTA VI cena de balada, sem pico forte |
 | 707859845 | alanzoka | GTA VI só narração, sem pico |
+| 106133545 | aspaszin | Valorant TDM sem voz e sem câmera, fraco |
+| 1054249942 | forever | Minecraft sem fala clara, sem pico |
