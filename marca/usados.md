@@ -147,6 +147,7 @@
 | 2026-12-14 | corte-145 | alanzoka | 3576858024 | “NÃO ERA PARA OLHAR” / O ALAN NO OUTLAST |
 | 2026-12-14 | corte-146 | aspaszin | 270792066 | O ASPAS FECHOU O ROUND / SEM PERDER NINGUÉM |
 | 2026-12-14 | corte-147 | ricfazeres | 3217699934 | O BARCO DO RIC EXPLODIU / E O TUBARÃO VEIO ATRÁS |
+| 2026-12-14 | corte-148 | coringa (kick) | clip_01M9D76R19VVVEGB75B9MTS61J | O CORINGA DIRIGINDO / NA CHUVA DO JAPÃO |
 
 
 ## Clipes descartados (nunca usar)
@@ -762,3 +763,13 @@
 | 1161184913 | paulinholoko | outro streamer, em inglês, sem pico |
 | 2583637727 | ricfazeres | GTA VI calmo, legenda queimada, sem pico |
 | 2550525189 | paulinholoko | logos e cupom de bet (Stake) na tela |
+| clip_01M9AS2MY3KZD6RVD3RACHFNMW | coringa (kick) | IRL conversa, sem jogo |
+| clip_01M9FVXVFXR3GP7SDRK2NF6AGZ | coringa (kick) | IRL, fala sobre suor, sem pico |
+| 3431860154 | snopey | nudez/cena sexual do GTA VI |
+| 521778674 | snopey | nudez (resort) do GTA VI |
+| 3085955436 | facada | nudez do GTA VI |
+| 3758020337 | facada | just chatting, sem jogo |
+| 2821546635 | facada | luta de boxe, legenda queimada, sem jogo |
+| 3605263416 | alanzoka | Thief escuro, legenda queimada |
+| 2766256846 | alanzoka | conversa, sem jogo |
+| 1780395931 | bistecone | GTA 6 calmo, sem pico |
