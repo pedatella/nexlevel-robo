@@ -145,6 +145,7 @@
 | 2026-12-14 | corte-143 | alanzoka | 43698123 | O ALAN JUROU QUE / QUEBROU O CONTROLE |
 | 2026-12-14 | corte-144 | forever | 4192157976 | O PLANO DO FOREVER / “FUNCIONOU! É VERDADE” |
 | 2026-12-14 | corte-145 | alanzoka | 3576858024 | “NÃO ERA PARA OLHAR” / O ALAN NO OUTLAST |
+| 2026-12-14 | corte-146 | aspaszin | 270792066 | O ASPAS FECHOU O ROUND / SEM PERDER NINGUÉM |
 
 
 ## Clipes descartados (nunca usar)
@@ -757,3 +758,6 @@
 | 707859845 | alanzoka | GTA VI só narração, sem pico |
 | 106133545 | aspaszin | Valorant TDM sem voz e sem câmera, fraco |
 | 1054249942 | forever | Minecraft sem fala clara, sem pico |
+| 1161184913 | paulinholoko | outro streamer, em inglês, sem pico |
+| 2583637727 | ricfazeres | GTA VI calmo, legenda queimada, sem pico |
+| 2550525189 | paulinholoko | logos e cupom de bet (Stake) na tela |
