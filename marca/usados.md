@@ -140,6 +140,7 @@
 | 2026-12-13 | corte-138 | alanzoka | 1566808969 | GOL NA PRORROGAÇÃO / E O ALAN VIROU CAMPEÃO |
 | 2026-12-13 | corte-139 | forever | 2057418743 | SERÁ QUE O XIXI DELE / ABRIU UM PORTAL? |
 | 2026-12-13 | corte-140 | forever | 1875826926 | O FOREVER RESOLVEU / O MISTÉRIO NA LIVE |
+| 2026-12-14 | corte-141 | bistecone | 853876772 | DEU UM CHUTE NO CACHORRO / E A POLÍCIA FOI ATRÁS DELE |
 
 
 ## Clipes descartados (nunca usar)
@@ -198,6 +199,8 @@
 | clip_01M7XW8N1G9TTF698X70GZYKWR | coringa (kick) | cena sugestiva do GTA VI |
 | 3228469390 | bistecone | conteúdo sexual/ofensivo na fala |
 | 1434403185 | alanzoka | legenda queimada na imagem e personagem seminu |
+| 593161209 | alanzoka | quarto/cena sugestiva do GTA VI, sem pico |
+| clip_01M9FVXVFXR3GP7SDRK2NF6AGZ | coringa (kick) | IRL em bar, sem jogo, seminudez |
 | clip_01M7XAN6B2RJ5H3G8FX5S3ZYMM | coringa (kick) | nudez / cena sexual (set de filmagem) do GTA VI |
 | clip_01M80JF2B3K9SZ6DF3W6JBMJK7 | coringa (kick) | nudez (chuveiro) do GTA VI |
 | clip_01M7Y3VDY5F5BJD6KHJCTXRQ5X | coringa (kick) | nudez/cena sexual do GTA VI e fala sexual |
