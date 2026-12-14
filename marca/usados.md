@@ -146,6 +146,7 @@
 | 2026-12-14 | corte-144 | forever | 4192157976 | O PLANO DO FOREVER / “FUNCIONOU! É VERDADE” |
 | 2026-12-14 | corte-145 | alanzoka | 3576858024 | “NÃO ERA PARA OLHAR” / O ALAN NO OUTLAST |
 | 2026-12-14 | corte-146 | aspaszin | 270792066 | O ASPAS FECHOU O ROUND / SEM PERDER NINGUÉM |
+| 2026-12-14 | corte-147 | ricfazeres | 3217699934 | O BARCO DO RIC EXPLODIU / E O TUBARÃO VEIO ATRÁS |
 
 
 ## Clipes descartados (nunca usar)
