@@ -142,6 +142,7 @@
 | 2026-12-13 | corte-140 | forever | 1875826926 | O FOREVER RESOLVEU / O MISTÉRIO NA LIVE |
 | 2026-12-14 | corte-141 | bistecone | 853876772 | DEU UM CHUTE NO CACHORRO / E A POLÍCIA FOI ATRÁS DELE |
 | 2026-12-14 | corte-142 | fragger_sandropt | 1269912449 | O FRAGGER NO MEIO DA GUERRA DE BUILD |
+| 2026-12-14 | corte-143 | alanzoka | 43698123 | O ALAN JUROU QUE / QUEBROU O CONTROLE |
 
 
 ## Clipes descartados (nunca usar)
@@ -748,3 +749,7 @@
 | 2821546635 | facada | luta de boxe com bet na tela, sem jogo |
 | 1520077055 | forever | Minecraft só conversa, legenda queimada |
 | 2155049832 | bistecone | IRL parque aquático, sem pico |
+
+| 4067101841 | facada | just chatting, fala de outro streamer (fofoca)|
+| 2946310368 | alanzoka | GTA VI cena de balada, sem pico forte |
+| 707859845 | alanzoka | GTA VI só narração, sem pico |
