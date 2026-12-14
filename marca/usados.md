@@ -141,6 +141,7 @@
 | 2026-12-13 | corte-139 | forever | 2057418743 | SERÁ QUE O XIXI DELE / ABRIU UM PORTAL? |
 | 2026-12-13 | corte-140 | forever | 1875826926 | O FOREVER RESOLVEU / O MISTÉRIO NA LIVE |
 | 2026-12-14 | corte-141 | bistecone | 853876772 | DEU UM CHUTE NO CACHORRO / E A POLÍCIA FOI ATRÁS DELE |
+| 2026-12-14 | corte-142 | fragger_sandropt | 1269912449 | O FRAGGER NO MEIO DA GUERRA DE BUILD |
 
 
 ## Clipes descartados (nunca usar)
@@ -744,3 +745,6 @@
 | 2403217258 | aspaszin | Valorant só gameplay, sem câmera |
 | clip_01M9JAE3AZH8M8799DB85MBG3C | coringa (kick) | IRL corrida de rua, sem pico, fala imprópria |
 | 1918398394 | kosky | IRL batida de carro real |
+| 2821546635 | facada | luta de boxe com bet na tela, sem jogo |
+| 1520077055 | forever | Minecraft só conversa, legenda queimada |
+| 2155049832 | bistecone | IRL parque aquático, sem pico |
